@@ -9,6 +9,8 @@ import {
   Trash2,
   RefreshCw,
   Copy,
+  ChevronRight,
+  Search,
 } from "lucide-react";
 import {
   RECIPES,
@@ -33,7 +35,7 @@ import {
   DialogTitle,
   DialogDescription,
 } from "@/components/ui/dialog";
-import { Cover } from "@/components/Cover";
+import { Thumb } from "@/components/Cover";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
 /* ---------------- helpers ---------------- */
@@ -42,6 +44,12 @@ function nf(x: number) {
   if (Number.isInteger(x)) return String(x);
   return String(Math.round(x * 10) / 10).replace(".", ",");
 }
+
+const norm = (x: string) =>
+  x
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "");
 
 const PLURAL: Record<string, string> = {
   fatia: "fatias",
@@ -266,6 +274,117 @@ function Stepper({
   );
 }
 
+/* ---------------- recipe row (compacto) ---------------- */
+
+function RecipeRow({
+  recipe,
+  onClick,
+}: {
+  recipe: Recipe;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      onClick={onClick}
+      className="group flex w-full items-center gap-3 rounded-xl border bg-card p-2.5 text-left transition hover:border-primary/50 hover:shadow-sm"
+    >
+      <Thumb recipe={recipe} size="md" />
+      <div className="min-w-0 flex-1">
+        <div className="flex items-center gap-1.5">
+          <h3 className="truncate text-sm font-semibold leading-tight tracking-tight">
+            {recipe.name}
+          </h3>
+          {recipe.tag && (
+            <span className="hidden shrink-0 rounded-full border border-amber/40 bg-amber/10 px-1.5 py-px font-mono text-[9px] font-semibold uppercase text-amber sm:inline">
+              {recipe.tag}
+            </span>
+          )}
+        </div>
+        <div className="mt-1 flex flex-wrap items-center gap-x-2 font-mono text-[11px] tabular-nums text-muted-foreground">
+          <span>
+            <b className="font-semibold text-foreground">{recipe.kcal}</b> kcal
+          </span>
+          <span className="font-semibold text-primary">P {recipe.p}</span>
+          <span>C {recipe.c}</span>
+          <span>G {recipe.f}</span>
+        </div>
+      </div>
+      <ChevronRight className="size-4 shrink-0 text-faint transition group-hover:text-primary" />
+    </button>
+  );
+}
+
+/* ---------------- recipe detail (dentro do dialog) ---------------- */
+
+function RecipeDetail({ recipe }: { recipe: Recipe }) {
+  const [s, setS] = useState(1);
+  return (
+    <>
+      <DialogHeader>
+        <div className="flex items-center gap-3">
+          <Thumb recipe={recipe} size="lg" />
+          <div className="min-w-0">
+            <DialogTitle className="truncate">{recipe.name}</DialogTitle>
+            <div className="mt-1 flex flex-wrap items-center gap-2">
+              <span className="font-mono text-[11px] uppercase tracking-widest text-faint">
+                {MEAL_NAME[recipe.meal]}
+              </span>
+              {recipe.tag && <Badge variant="tag">{recipe.tag}</Badge>}
+            </div>
+          </div>
+        </div>
+      </DialogHeader>
+      <div className="min-h-0 flex-1 overflow-y-auto px-5 py-4">
+        <MacroChips
+          kcal={Math.round(recipe.kcal * s)}
+          p={Math.round(recipe.p * s)}
+          c={Math.round(recipe.c * s)}
+          f={Math.round(recipe.f * s)}
+        />
+        <div className="mt-3 flex items-center justify-between gap-2 border-t border-dashed pt-3">
+          <span className="text-xs font-semibold text-muted-foreground">
+            Fazer para
+          </span>
+          <Stepper
+            value={s}
+            onDec={() => setS((v) => Math.max(1, v - 1))}
+            onInc={() => setS((v) => Math.min(8, v + 1))}
+          />
+        </div>
+        <p className="mb-2 mt-4 font-mono text-[11px] font-semibold uppercase tracking-wider text-primary">
+          Ingredientes
+        </p>
+        <ul className="flex flex-col gap-1">
+          {recipe.ing.map(([q, u, n], idx) => (
+            <li key={idx} className="flex items-baseline gap-2 text-[13px]">
+              <span className="min-w-[80px] font-mono font-semibold tabular-nums text-primary">
+                {q == null ? "a gosto" : qtyLabel(q * s, u)}
+              </span>
+              <span className="text-muted-foreground">{n}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="mb-2 mt-4 font-mono text-[11px] font-semibold uppercase tracking-wider text-primary">
+          Modo de preparo
+        </p>
+        <ol className="flex flex-col gap-2 pb-2">
+          {recipe.steps.map((st, idx) => (
+            <li
+              key={idx}
+              className="relative pl-8 text-[13px] leading-relaxed text-muted-foreground"
+            >
+              <span className="absolute left-0 top-0 flex size-5 items-center justify-center rounded-full border bg-secondary font-mono text-[11px] font-semibold text-primary">
+                {idx + 1}
+              </span>
+              {st}
+            </li>
+          ))}
+        </ol>
+      </div>
+    </>
+  );
+}
+
 /* ---------------- App ---------------- */
 
 const TYPE_FILTERS: { key: TypeKey; label: string }[] = [
@@ -293,11 +412,12 @@ export default function App() {
     DEFAULT_STATE
   );
   const [picker, setPicker] = useState<string | null>(null);
+  const [detail, setDetail] = useState<Recipe | null>(null);
   const [toast, setToast] = useState<string | null>(null);
   const toastTimer = useRef<number | undefined>(undefined);
   const [mealFilter, setMealFilter] = useState<string>("all");
   const [typeFilter, setTypeFilter] = useState<TypeKey>("todos");
-  const [rServings, setRServings] = useState<Record<string, number>>({});
+  const [query, setQuery] = useState("");
 
   function showToast(msg: string) {
     setToast(msg);
@@ -419,15 +539,15 @@ export default function App() {
       .catch(() => showToast("Não consegui copiar"));
   }
 
-  const filteredRecipes = useMemo(
-    () =>
-      RECIPES.filter(
-        (r) =>
-          (mealFilter === "all" || r.meal === mealFilter) &&
-          matchType(r, typeFilter)
-      ),
-    [mealFilter, typeFilter]
-  );
+  const filteredRecipes = useMemo(() => {
+    const q = norm(query.trim());
+    return RECIPES.filter(
+      (r) =>
+        (mealFilter === "all" || r.meal === mealFilter) &&
+        matchType(r, typeFilter) &&
+        (!q || norm(r.name).includes(q))
+    );
+  }, [mealFilter, typeFilter, query]);
 
   const weekAvg = useMemo(() => {
     let sumK = 0,
@@ -631,7 +751,7 @@ export default function App() {
                   ) : (
                     <>
                       <div className="flex items-center gap-3">
-                        <Cover recipe={r} size="sm" hideTag />
+                        <Thumb recipe={r} size="sm" />
                         <h3 className="text-[15px] font-bold leading-tight tracking-tight">
                           {r.name}
                         </h3>
@@ -786,7 +906,16 @@ export default function App() {
 
         {/* ---------- RECIPES ---------- */}
         <TabsContent value="recipes" className="pb-24">
-          <div className="mb-3 flex flex-wrap gap-2">
+          <div className="relative mb-3">
+            <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-faint" />
+            <input
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Buscar receita pelo nome…"
+              className="w-full rounded-lg border bg-card py-2.5 pl-9 pr-3 text-sm outline-none transition placeholder:text-faint focus:border-primary focus:ring-2 focus:ring-primary/20"
+            />
+          </div>
+          <div className="mb-2.5 flex flex-wrap gap-2">
             {MEAL_FILTERS.map(([k, label]) => (
               <button
                 key={k}
@@ -802,7 +931,7 @@ export default function App() {
               </button>
             ))}
           </div>
-          <div className="mb-5 flex flex-wrap gap-2">
+          <div className="mb-4 flex flex-wrap gap-2">
             {TYPE_FILTERS.map((t) => (
               <button
                 key={t.key}
@@ -819,132 +948,53 @@ export default function App() {
             ))}
           </div>
 
-          <p className="mb-4 font-mono text-xs text-faint">
+          <p className="mb-3 font-mono text-xs text-faint">
             {filteredRecipes.length} receita(s)
           </p>
 
-          <div className="grid items-start gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
-            {filteredRecipes.map((r) => {
-              const s = rServings[r.id] || 1;
-              return (
-                <Card key={r.id} className="overflow-hidden p-0">
-                  <Cover recipe={r} size="big" />
-                  <div className="flex flex-col gap-2.5 p-4">
-                    <div>
-                      <span className="font-mono text-[10px] font-semibold uppercase tracking-widest text-faint">
-                        {MEAL_NAME[r.meal]}
-                      </span>
-                      <h3 className="mt-1 text-base font-bold leading-tight tracking-tight">
-                        {r.name}
-                      </h3>
-                    </div>
-                    <MacroChips
-                      kcal={Math.round(r.kcal * s)}
-                      p={Math.round(r.p * s)}
-                      c={Math.round(r.c * s)}
-                      f={Math.round(r.f * s)}
-                    />
-                    <div className="flex items-center justify-between gap-2 border-t border-dashed pt-3">
-                      <span className="text-xs font-semibold text-muted-foreground">
-                        Fazer para
-                      </span>
-                      <Stepper
-                        value={s}
-                        onDec={() =>
-                          setRServings((p) => ({
-                            ...p,
-                            [r.id]: Math.max(1, s - 1),
-                          }))
-                        }
-                        onInc={() =>
-                          setRServings((p) => ({
-                            ...p,
-                            [r.id]: Math.min(8, s + 1),
-                          }))
-                        }
-                      />
-                    </div>
-                    <div>
-                      <p className="mb-2 mt-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-primary">
-                        Ingredientes
-                      </p>
-                      <ul className="flex flex-col gap-1">
-                        {r.ing.map(([q, u, n], idx) => (
-                          <li
-                            key={idx}
-                            className="flex items-baseline gap-2 text-[13px]"
-                          >
-                            <span className="min-w-[78px] font-mono font-semibold tabular-nums text-primary">
-                              {q == null ? "a gosto" : qtyLabel(q * s, u)}
-                            </span>
-                            <span className="text-muted-foreground">{n}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div>
-                      <p className="mb-2 mt-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-primary">
-                        Modo de preparo
-                      </p>
-                      <ol className="flex flex-col gap-2">
-                        {r.steps.map((st, idx) => (
-                          <li
-                            key={idx}
-                            className="relative pl-8 text-[13px] leading-relaxed text-muted-foreground"
-                          >
-                            <span className="absolute left-0 top-0 flex size-5 items-center justify-center rounded-full border bg-secondary font-mono text-[11px] font-semibold text-primary">
-                              {idx + 1}
-                            </span>
-                            {st}
-                          </li>
-                        ))}
-                      </ol>
-                    </div>
-                  </div>
-                </Card>
-              );
-            })}
-          </div>
+          {filteredRecipes.length === 0 ? (
+            <p className="py-10 text-center text-sm text-muted-foreground">
+              Nenhuma receita com esses filtros. Tente limpar a busca.
+            </p>
+          ) : (
+            <div className="grid gap-2.5 sm:grid-cols-2">
+              {filteredRecipes.map((r) => (
+                <RecipeRow key={r.id} recipe={r} onClick={() => setDetail(r)} />
+              ))}
+            </div>
+          )}
         </TabsContent>
       </Tabs>
 
       {/* Picker dialog */}
       <Dialog open={picker !== null} onOpenChange={(o) => !o && setPicker(null)}>
-        <DialogContent className="max-h-[85vh] overflow-hidden">
+        <DialogContent>
           <DialogHeader>
             <DialogTitle>{picker ? MEAL_NAME[picker] : ""}</DialogTitle>
             <DialogDescription>
               Toque numa receita para adicionar ao dia.
             </DialogDescription>
           </DialogHeader>
-          <div className="grid gap-3 overflow-y-auto px-5 pb-6 sm:grid-cols-2">
+          <div className="grid min-h-0 flex-1 gap-2 overflow-y-auto p-4 sm:grid-cols-2">
             {picker &&
               RECIPES.filter((r) => r.meal === picker).map((r) => (
-                <button
+                <RecipeRow
                   key={r.id}
+                  recipe={r}
                   onClick={() => {
                     setSel(picker, r.id);
                     setPicker(null);
                   }}
-                  className="flex flex-col overflow-hidden rounded-xl border bg-card text-left transition hover:-translate-y-0.5 hover:border-primary"
-                >
-                  <Cover recipe={r} size="pick" />
-                  <div className="flex flex-col gap-2 p-3">
-                    <span className="text-sm font-bold leading-tight tracking-tight">
-                      {r.name}
-                    </span>
-                    <MacroChips kcal={r.kcal} p={r.p} c={r.c} f={r.f} />
-                    <p className="text-xs leading-snug text-muted-foreground">
-                      {r.ing
-                        .slice(0, 4)
-                        .map((i) => i[2])
-                        .join(", ")}
-                      …
-                    </p>
-                  </div>
-                </button>
+                />
               ))}
           </div>
+        </DialogContent>
+      </Dialog>
+
+      {/* Detail dialog */}
+      <Dialog open={detail !== null} onOpenChange={(o) => !o && setDetail(null)}>
+        <DialogContent>
+          {detail && <RecipeDetail key={detail.id} recipe={detail} />}
         </DialogContent>
       </Dialog>
 
