@@ -1,32 +1,51 @@
-# React + TypeScript + Vite
+# 🥗 Prep — Planejador de dieta da semana
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Site para montar o cardápio da semana com receitas de **alta proteína e baixa
+caloria**, ver os macros ao vivo contra uma meta e gerar a **lista de compras
+automática**.
 
-Currently, two official plugins are available:
+**No ar:** https://gabrieldallape.github.io/meal-prep-fit/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## O que faz
 
-## React Compiler
+- **📅 Planejar semana** — monte 1 ou 2 semanas, escolhendo 1 receita por
+  refeição (café, almoço, lanche, janta). O painel soma calorias, proteína,
+  carbo e gordura do dia contra a meta e mostra a média da semana. Multiplicador
+  de porções por refeição.
+- **🛒 Lista de compras** — soma os ingredientes de tudo que foi planejado (já
+  ajustado pelas porções), agrupado por seção do mercado. Marque itens e copie a
+  lista com um clique.
+- **📖 Receitas** — catálogo com **112 receitas**, filtrável por refeição e por
+  tipo (🍗 frango, 🥩 carne, 🐟 peixe, 🥚 ovo, 🌱 vegetariano, 📱 TikTok,
+  🍱 meal prep). Cada uma com medidas exatas, preparo em passos e multiplicador.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Tema claro/escuro e todo o estado salvo no navegador.
 
-## Expanding the Oxlint configuration
+## Metas embutidas
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+Calibradas para o perfil-alvo (~77,8 kg, 23,2% de gordura, foco em secar sem
+perder músculo): **~1.900 kcal/dia** e **~160 g de proteína/dia**. Ajuste em
+`src/data.ts` (`GOALS`).
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Stack
+
+React + TypeScript + Vite · Tailwind CSS v4 · **shadcn/ui** (Radix) · lucide-react.
+
+## Rodar localmente
+
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Deploy (GitHub Pages)
+
+O site é servido pela branch `gh-pages`. Para republicar após mudanças:
+
+```bash
+npm run build
+npx gh-pages -d dist
+```
+
+> As receitas são um ponto de partida; os valores nutricionais são estimativas
+> por porção e não substituem orientação de nutricionista.
