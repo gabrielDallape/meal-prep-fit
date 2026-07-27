@@ -12141,6 +12141,93 @@ export const RECIPES: Recipe[] = [
       "Polvilhe canela por cima.",
       "Sirva bem gelado."
     ]
+  },
+  {
+    "id": "x101",
+    "meal": "janta",
+    "name": "Hot pocket de frango buffalo",
+    "tag": "📱 TikTok",
+    "emoji": "🥟",
+    "hue": 16,
+    "kcal": 425,
+    "p": 50,
+    "c": 44,
+    "f": 4,
+    "ing": [
+      [
+        50,
+        "g",
+        "farinha de trigo",
+        "Mercearia"
+      ],
+      [
+        50,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ],
+      [
+        115,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "mussarela light",
+        "Laticínios e frios"
+      ],
+      [
+        35,
+        "g",
+        "queijo cottage",
+        "Laticínios e frios"
+      ],
+      [
+        25,
+        "g",
+        "molho buffalo",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "g",
+        "cream cheese light",
+        "Laticínios e frios"
+      ],
+      [
+        null,
+        "",
+        "fermento em pó",
+        "Mercearia"
+      ],
+      [
+        null,
+        "",
+        "sal de alho e páprica",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "",
+        "cebolinha",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Massa: misture a farinha, o iogurte grego, uma pitada de fermento e temperos até formar uma massa lisa.",
+      "Recheio: cozinhe e desfie o frango e refogue com a cebola, o molho buffalo e temperos.",
+      "Molho proteico: bata o cottage, o cream cheese, um pouco de leite e molho buffalo; misture ao frango com a mussarela.",
+      "Abra a massa, recheie, feche em formato de hot pocket e sele bem as bordas.",
+      "Asse a 200°C por ~20 min até dourar (ou air fryer). Congela bem por até 1 mês."
+    ]
   }
 ];
 
