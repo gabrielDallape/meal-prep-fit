@@ -35,6 +35,11 @@ import {
   DialogTitle,
   DialogDescription,
 } from "@/components/ui/dialog";
+import {
+  HoverCard,
+  HoverCardTrigger,
+  HoverCardContent,
+} from "@/components/ui/hover-card";
 import { Thumb } from "@/components/Cover";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
@@ -311,6 +316,54 @@ function RecipeRow({
       </div>
       <ChevronRight className="size-4 shrink-0 text-faint transition group-hover:text-primary" />
     </button>
+  );
+}
+
+/* ---------------- recipe preview (hover) ---------------- */
+
+function RecipePreview({ recipe }: { recipe: Recipe }) {
+  return (
+    <div className="flex flex-col gap-2.5">
+      <div className="flex items-center gap-2.5">
+        <Thumb recipe={recipe} size="md" />
+        <div className="min-w-0">
+          <p className="text-sm font-semibold leading-tight">{recipe.name}</p>
+          <p className="mt-0.5 font-mono text-[11px] tabular-nums text-muted-foreground">
+            {recipe.kcal} kcal · P {recipe.p} · C {recipe.c} · G {recipe.f}
+          </p>
+        </div>
+      </div>
+      <div>
+        <p className="mb-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-primary">
+          Ingredientes
+        </p>
+        <p className="text-[12px] leading-relaxed text-muted-foreground">
+          {recipe.ing
+            .map((i) =>
+              i[0] == null ? i[2] : `${qtyLabel(i[0], i[1])} ${i[2]}`
+            )
+            .join(" · ")}
+        </p>
+      </div>
+      <div>
+        <p className="mb-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-primary">
+          Modo de preparo
+        </p>
+        <ol className="flex flex-col gap-1">
+          {recipe.steps.map((st, i) => (
+            <li
+              key={i}
+              className="flex gap-1.5 text-[12px] leading-snug text-muted-foreground"
+            >
+              <span className="font-mono font-semibold text-primary">
+                {i + 1}.
+              </span>
+              <span>{st}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
   );
 }
 
@@ -978,14 +1031,26 @@ export default function App() {
           <div className="grid min-h-0 flex-1 gap-2 overflow-y-auto p-4 sm:grid-cols-2">
             {picker &&
               RECIPES.filter((r) => r.meal === picker).map((r) => (
-                <RecipeRow
-                  key={r.id}
-                  recipe={r}
-                  onClick={() => {
-                    setSel(picker, r.id);
-                    setPicker(null);
-                  }}
-                />
+                <HoverCard key={r.id} openDelay={120} closeDelay={60}>
+                  <HoverCardTrigger asChild>
+                    <div>
+                      <RecipeRow
+                        recipe={r}
+                        onClick={() => {
+                          setSel(picker, r.id);
+                          setPicker(null);
+                        }}
+                      />
+                    </div>
+                  </HoverCardTrigger>
+                  <HoverCardContent
+                    side="right"
+                    align="start"
+                    className="max-h-[70vh] w-80 overflow-y-auto"
+                  >
+                    <RecipePreview recipe={r} />
+                  </HoverCardContent>
+                </HoverCard>
               ))}
           </div>
         </DialogContent>
