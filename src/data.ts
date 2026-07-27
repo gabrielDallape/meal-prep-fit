@@ -6098,6 +6098,6049 @@ export const RECIPES: Recipe[] = [
       "Volte o frango, adicione o grão-de-bico e o leite de coco e cozinhe ~12 min.",
       "Misture o espinafre no fim, ajuste o sal e sirva."
     ]
+  },
+  {
+    "id": "x1",
+    "meal": "almoco",
+    "name": "Frango Teriyaki com Arroz",
+    "tag": "🍱 Meal prep",
+    "emoji": "🍗",
+    "hue": 18,
+    "kcal": 430,
+    "p": 41,
+    "c": 48,
+    "f": 9,
+    "ing": [
+      [
+        150,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        30,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "ml",
+        "mel",
+        "Mercearia"
+      ],
+      [
+        10,
+        "g",
+        "gengibre",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "óleo de gergelim",
+        "Temperos e molhos"
+      ],
+      [
+        100,
+        "g",
+        "arroz",
+        "Mercearia"
+      ],
+      [
+        60,
+        "g",
+        "brócolis",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "g",
+        "gergelim",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Misture shoyu, mel, gengibre e alho ralados para o molho teriyaki.",
+      "Doure o frango em fatias no óleo de gergelim até selar.",
+      "Junte o molho e cozinhe até engrossar e caramelizar.",
+      "Sirva sobre o arroz com brócolis no vapor e salpique gergelim."
+    ]
+  },
+  {
+    "id": "x2",
+    "meal": "janta",
+    "name": "Katsu de Frango de Forno",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍱",
+    "hue": 36,
+    "kcal": 460,
+    "p": 43,
+    "c": 38,
+    "f": 13,
+    "ing": [
+      [
+        150,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "farinha panko",
+        "Mercearia"
+      ],
+      [
+        20,
+        "g",
+        "farinha de trigo",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        20,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        15,
+        "g",
+        "ketchup",
+        "Temperos e molhos"
+      ],
+      [
+        5,
+        "ml",
+        "molho inglês",
+        "Temperos e molhos"
+      ],
+      [
+        80,
+        "g",
+        "repolho",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Abra o frango em bife fino, passe na farinha, no ovo e no panko.",
+      "Asse a 200°C por 20 min virando na metade, até dourar e ficar crocante.",
+      "Misture shoyu, ketchup e molho inglês para o molho katsu.",
+      "Sirva fatiado sobre repolho cru bem fininho, regado com o molho."
+    ]
+  },
+  {
+    "id": "x3",
+    "meal": "almoco",
+    "name": "Poke Bowl de Salmão",
+    "tag": "📱 TikTok",
+    "emoji": "🐟",
+    "hue": 200,
+    "kcal": 480,
+    "p": 33,
+    "c": 44,
+    "f": 20,
+    "ing": [
+      [
+        120,
+        "g",
+        "salmão",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "g",
+        "arroz",
+        "Mercearia"
+      ],
+      [
+        30,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        5,
+        "ml",
+        "óleo de gergelim",
+        "Temperos e molhos"
+      ],
+      [
+        50,
+        "g",
+        "pepino",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "cenoura",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "abacate",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "g",
+        "gergelim",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Corte o salmão cru em cubos e marine no shoyu com óleo de gergelim por 10 min.",
+      "Monte a tigela com o arroz morno na base.",
+      "Distribua o salmão, pepino, cenoura ralada e abacate em fatias.",
+      "Finalize com gergelim e um fio da marinada."
+    ]
+  },
+  {
+    "id": "x4",
+    "meal": "almoco",
+    "name": "Bibimbap Coreano",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍲",
+    "hue": 5,
+    "kcal": 500,
+    "p": 35,
+    "c": 50,
+    "f": 15,
+    "ing": [
+      [
+        100,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "g",
+        "arroz",
+        "Mercearia"
+      ],
+      [
+        50,
+        "g",
+        "cenoura",
+        "Hortifruti"
+      ],
+      [
+        60,
+        "g",
+        "espinafre",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "broto de feijão",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "gochujang",
+        "Temperos e molhos"
+      ],
+      [
+        20,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        5,
+        "ml",
+        "óleo de gergelim",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Refogue a carne moída com shoyu até dourar.",
+      "Salteie separadamente cenoura, espinafre e broto de feijão.",
+      "Monte o arroz na tigela e disponha carne e legumes em setores.",
+      "Frite o ovo com gema mole por cima e sirva com gochujang e óleo de gergelim."
+    ]
+  },
+  {
+    "id": "x5",
+    "meal": "janta",
+    "name": "Bulgogi de Carne",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥩",
+    "hue": 25,
+    "kcal": 510,
+    "p": 42,
+    "c": 40,
+    "f": 18,
+    "ing": [
+      [
+        150,
+        "g",
+        "alcatra",
+        "Carnes e ovos"
+      ],
+      [
+        30,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        30,
+        "g",
+        "maçã",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "óleo de gergelim",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "ml",
+        "mel",
+        "Mercearia"
+      ],
+      [
+        50,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        100,
+        "g",
+        "arroz",
+        "Mercearia"
+      ],
+      [
+        5,
+        "g",
+        "gergelim",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Fatie a carne bem fina e marine com shoyu, maçã ralada, alho, mel e óleo de gergelim por 20 min.",
+      "Aqueça uma frigideira bem quente e grelhe a carne com a cebola em rodelas.",
+      "Salteie rápido até caramelizar sem soltar muita água.",
+      "Sirva com o arroz e finalize com gergelim."
+    ]
+  },
+  {
+    "id": "x6",
+    "meal": "almoco",
+    "name": "Pad Thai Fit de Camarão",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍤",
+    "hue": 45,
+    "kcal": 470,
+    "p": 34,
+    "c": 50,
+    "f": 12,
+    "ing": [
+      [
+        120,
+        "g",
+        "camarão",
+        "Carnes e ovos"
+      ],
+      [
+        80,
+        "g",
+        "macarrão de arroz",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "broto de feijão",
+        "Hortifruti"
+      ],
+      [
+        15,
+        "ml",
+        "molho de peixe",
+        "Temperos e molhos"
+      ],
+      [
+        15,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "amendoim",
+        "Mercearia"
+      ],
+      [
+        10,
+        "g",
+        "cebolinha",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Hidrate o macarrão de arroz até ficar al dente e escorra.",
+      "Salteie o camarão, empurre para o lado e mexa o ovo na frigideira.",
+      "Junte o macarrão, molho de peixe, shoyu e suco de limão e misture.",
+      "Acrescente o broto de feijão, finalize com amendoim triturado e cebolinha."
+    ]
+  },
+  {
+    "id": "x7",
+    "meal": "janta",
+    "name": "Curry Verde Tailandês de Frango",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍛",
+    "hue": 120,
+    "kcal": 520,
+    "p": 38,
+    "c": 35,
+    "f": 22,
+    "ing": [
+      [
+        150,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "ml",
+        "leite de coco",
+        "Mercearia"
+      ],
+      [
+        20,
+        "g",
+        "pasta de curry verde",
+        "Temperos e molhos"
+      ],
+      [
+        60,
+        "g",
+        "abobrinha",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        15,
+        "ml",
+        "molho de peixe",
+        "Temperos e molhos"
+      ],
+      [
+        80,
+        "g",
+        "arroz",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Refogue a pasta de curry no leite de coco até soltar o aroma.",
+      "Junte o frango em cubos e cozinhe até selar.",
+      "Adicione abobrinha, pimentão e o molho de peixe e cozinhe até amaciar.",
+      "Sirva bem quente acompanhado do arroz."
+    ]
+  },
+  {
+    "id": "x8",
+    "meal": "almoco",
+    "name": "Frango Kung Pao",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥜",
+    "hue": 10,
+    "kcal": 500,
+    "p": 42,
+    "c": 40,
+    "f": 18,
+    "ing": [
+      [
+        150,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        25,
+        "g",
+        "amendoim",
+        "Mercearia"
+      ],
+      [
+        30,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "ml",
+        "vinagre de arroz",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "un",
+        "pimenta",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "gengibre",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        100,
+        "g",
+        "arroz",
+        "Mercearia"
+      ],
+      [
+        5,
+        "g",
+        "amido de milho",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Corte o frango em cubos e sele em fogo alto até dourar.",
+      "Refogue alho, gengibre e pimenta, junte o pimentão.",
+      "Misture shoyu, vinagre e amido dissolvido e jogue na panela até engrossar.",
+      "Acrescente o amendoim e sirva sobre o arroz."
+    ]
+  },
+  {
+    "id": "x9",
+    "meal": "lanche",
+    "name": "Gyoza de Porco",
+    "tag": "📱 TikTok",
+    "emoji": "🥟",
+    "hue": 60,
+    "kcal": 300,
+    "p": 24,
+    "c": 28,
+    "f": 10,
+    "ing": [
+      [
+        100,
+        "g",
+        "lombo suíno moído",
+        "Carnes e ovos"
+      ],
+      [
+        8,
+        "un",
+        "massa para pastel",
+        "Mercearia"
+      ],
+      [
+        50,
+        "g",
+        "repolho",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "cebolinha",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        15,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        5,
+        "ml",
+        "óleo de gergelim",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Misture o lombo moído com repolho picado, cebolinha, alho, shoyu e óleo de gergelim.",
+      "Recheie os discos de massa e feche fazendo dobras na borda.",
+      "Doure a base numa frigideira antiaderente por 2 min.",
+      "Adicione um pouco de líquido, tampe e cozinhe no vapor até a massa ficar translúcida."
+    ]
+  },
+  {
+    "id": "x10",
+    "meal": "janta",
+    "name": "Ramen Proteico",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍜",
+    "hue": 280,
+    "kcal": 520,
+    "p": 46,
+    "c": 50,
+    "f": 12,
+    "ing": [
+      [
+        80,
+        "g",
+        "macarrão",
+        "Mercearia"
+      ],
+      [
+        120,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        20,
+        "g",
+        "missô",
+        "Temperos e molhos"
+      ],
+      [
+        30,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        50,
+        "g",
+        "cogumelo",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "milho",
+        "Mercearia"
+      ],
+      [
+        10,
+        "g",
+        "cebolinha",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Cozinhe o frango no caldo temperado com missô e shoyu e desfie.",
+      "Cozinhe o ovo por 7 min para gema cremosa e corte ao meio.",
+      "Cozinhe o macarrão no próprio caldo com os cogumelos.",
+      "Monte a tigela com macarrão, caldo, frango, ovo, milho e cebolinha."
+    ]
+  },
+  {
+    "id": "x11",
+    "meal": "lanche",
+    "name": "Larb - Salada Thai de Carne",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥗",
+    "hue": 90,
+    "kcal": 220,
+    "p": 25,
+    "c": 8,
+    "f": 10,
+    "ing": [
+      [
+        120,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        15,
+        "ml",
+        "molho de peixe",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "cebola roxa",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "pimenta",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "un",
+        "hortelã",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "un",
+        "coentro",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "alface",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Refogue a carne moída em fogo alto até soltar, sem óleo.",
+      "Desligue e tempere com molho de peixe, suco de limão e pimenta.",
+      "Misture cebola roxa fatiada, hortelã e coentro picados.",
+      "Sirva morno sobre folhas de alface."
+    ]
+  },
+  {
+    "id": "x12",
+    "meal": "janta",
+    "name": "Tofu Apimentado Coreano",
+    "tag": "🌱 Veg",
+    "emoji": "🌶️",
+    "hue": 350,
+    "kcal": 430,
+    "p": 32,
+    "c": 40,
+    "f": 16,
+    "ing": [
+      [
+        250,
+        "g",
+        "tofu",
+        "Laticínios e frios"
+      ],
+      [
+        60,
+        "g",
+        "edamame",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "gochujang",
+        "Temperos e molhos"
+      ],
+      [
+        20,
+        "ml",
+        "shoyu",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "óleo de gergelim",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "g",
+        "cebolinha",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "g",
+        "arroz",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Corte o tofu em cubos e doure numa frigideira antiaderente até firmar.",
+      "Misture gochujang, shoyu, alho e óleo de gergelim para o molho.",
+      "Envolva o tofu no molho e junte o edamame cozido.",
+      "Sirva sobre o arroz com cebolinha picada por cima."
+    ]
+  },
+  {
+    "id": "x13",
+    "meal": "lanche",
+    "name": "Rolinho Vietnamita de Camarão",
+    "tag": "📱 TikTok",
+    "emoji": "🌯",
+    "hue": 160,
+    "kcal": 240,
+    "p": 20,
+    "c": 30,
+    "f": 5,
+    "ing": [
+      [
+        3,
+        "un",
+        "papel de arroz",
+        "Mercearia"
+      ],
+      [
+        80,
+        "g",
+        "camarão",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "macarrão de arroz",
+        "Mercearia"
+      ],
+      [
+        30,
+        "g",
+        "cenoura",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "pepino",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "alface",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "un",
+        "hortelã",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "ml",
+        "molho de peixe",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Cozinhe o camarão e o macarrão de arroz e escorra bem.",
+      "Umedeça cada papel de arroz até ficar maleável.",
+      "Recheie com alface, macarrão, cenoura, pepino, hortelã e camarão e enrole firme.",
+      "Sirva com molho de peixe misturado ao suco de limão."
+    ]
+  },
+  {
+    "id": "x14",
+    "meal": "cafe",
+    "name": "Tamago Sando - Sanduíche de Ovo",
+    "tag": "📱 TikTok",
+    "emoji": "🥪",
+    "hue": 50,
+    "kcal": 340,
+    "p": 23,
+    "c": 28,
+    "f": 15,
+    "ing": [
+      [
+        3,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        2,
+        "fatia",
+        "pão de forma integral",
+        "Mercearia"
+      ],
+      [
+        15,
+        "g",
+        "maionese",
+        "Temperos e molhos"
+      ],
+      [
+        5,
+        "g",
+        "mostarda",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Cozinhe os ovos por 9 min, descasque e amasse com garfo.",
+      "Misture com maionese e mostarda até virar um creme.",
+      "Recheie o pão de forma sem casca com o creme de ovo.",
+      "Prense levemente, corte ao meio e sirva."
+    ]
+  },
+  {
+    "id": "x15",
+    "meal": "almoco",
+    "name": "Strogonoff de frango fit",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍗",
+    "hue": 24,
+    "kcal": 430,
+    "p": 42,
+    "c": 38,
+    "f": 11,
+    "ing": [
+      [
+        150,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "g",
+        "iogurte natural desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        80,
+        "g",
+        "cogumelo paris",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "extrato de tomate",
+        "Temperos e molhos"
+      ],
+      [
+        60,
+        "g",
+        "arroz integral",
+        "Mercearia"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        15,
+        "ml",
+        "mostarda",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Refogue cebola e alho e doure o frango em cubos.",
+      "Junte cogumelos, extrato de tomate e mostarda e cozinhe.",
+      "Desligue o fogo e misture o iogurte para não talhar.",
+      "Sirva com o arroz integral cozido."
+    ]
+  },
+  {
+    "id": "x16",
+    "meal": "almoco",
+    "name": "Escondidinho de carne fit",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥘",
+    "hue": 36,
+    "kcal": 460,
+    "p": 41,
+    "c": 40,
+    "f": 13,
+    "ing": [
+      [
+        150,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        300,
+        "g",
+        "mandioca",
+        "Hortifruti"
+      ],
+      [
+        100,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        40,
+        "g",
+        "extrato de tomate",
+        "Temperos e molhos"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "queijo cottage",
+        "Laticínios e frios"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Cozinhe a mandioca e amasse com o leite formando purê.",
+      "Refogue cebola, alho e a carne moída com extrato de tomate.",
+      "Monte a carne no fundo e cubra com o purê.",
+      "Espalhe o cottage por cima e leve ao forno para gratinar."
+    ]
+  },
+  {
+    "id": "x17",
+    "meal": "janta",
+    "name": "Moqueca de peixe fit",
+    "tag": "🔥 Gostosa",
+    "emoji": "🐟",
+    "hue": 18,
+    "kcal": 390,
+    "p": 40,
+    "c": 18,
+    "f": 16,
+    "ing": [
+      [
+        180,
+        "g",
+        "filé de tilápia",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "ml",
+        "leite de coco light",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "ml",
+        "azeite",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "g",
+        "coentro",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Tempere a tilápia com limão e sal.",
+      "Monte camadas de cebola, tomate e pimentão na panela.",
+      "Coloque o peixe, regue o leite de coco e o azeite.",
+      "Cozinhe tampado por 15 min e finalize com coentro."
+    ]
+  },
+  {
+    "id": "x18",
+    "meal": "almoco",
+    "name": "Baião de dois fit",
+    "tag": "🍱 Meal prep",
+    "emoji": "🍲",
+    "hue": 45,
+    "kcal": 470,
+    "p": 33,
+    "c": 55,
+    "f": 11,
+    "ing": [
+      [
+        80,
+        "g",
+        "arroz integral",
+        "Mercearia"
+      ],
+      [
+        120,
+        "g",
+        "feijão fradinho",
+        "Mercearia"
+      ],
+      [
+        80,
+        "g",
+        "carne seca dessalgada",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "queijo coalho light",
+        "Laticínios e frios"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "cheiro-verde",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Cozinhe o feijão fradinho e reserve o caldo.",
+      "Desfie e refogue a carne seca com cebola e alho.",
+      "Junte o arroz, o feijão e um pouco do caldo e cozinhe.",
+      "Finalize com queijo coalho e cheiro-verde."
+    ]
+  },
+  {
+    "id": "x19",
+    "meal": "almoco",
+    "name": "Frango com quiabo fit",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍗",
+    "hue": 90,
+    "kcal": 400,
+    "p": 44,
+    "c": 22,
+    "f": 13,
+    "ing": [
+      [
+        170,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        120,
+        "g",
+        "quiabo",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        15,
+        "ml",
+        "azeite",
+        "Temperos e molhos"
+      ],
+      [
+        60,
+        "g",
+        "fubá",
+        "Mercearia"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Doure o frango em cubos com cebola e alho.",
+      "Salteie o quiabo à parte para não embuchar.",
+      "Junte o quiabo, tomate e um pouco de água ao frango.",
+      "Sirva com angu de fubá cozido."
+    ]
+  },
+  {
+    "id": "x20",
+    "meal": "almoco",
+    "name": "Feijoada light",
+    "tag": "🍱 Meal prep",
+    "emoji": "🫘",
+    "hue": 15,
+    "kcal": 480,
+    "p": 38,
+    "c": 48,
+    "f": 13,
+    "ing": [
+      [
+        130,
+        "g",
+        "feijão preto",
+        "Mercearia"
+      ],
+      [
+        80,
+        "g",
+        "lombo suíno magro",
+        "Carnes e ovos"
+      ],
+      [
+        60,
+        "g",
+        "carne seca dessalgada",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "paio light",
+        "Carnes e ovos"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "laranja",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "louro",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Dessalgue as carnes e cozinhe o feijão com louro.",
+      "Doure lombo, carne seca e paio com cebola e alho.",
+      "Junte as carnes ao feijão e cozinhe até engrossar.",
+      "Sirva com couve e gomos de laranja."
+    ]
+  },
+  {
+    "id": "x21",
+    "meal": "janta",
+    "name": "Bobó de camarão fit",
+    "tag": "🔥 Gostosa",
+    "emoji": "🦐",
+    "hue": 28,
+    "kcal": 410,
+    "p": 36,
+    "c": 30,
+    "f": 16,
+    "ing": [
+      [
+        160,
+        "g",
+        "camarão limpo",
+        "Carnes e ovos"
+      ],
+      [
+        250,
+        "g",
+        "mandioca",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "ml",
+        "leite de coco light",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        15,
+        "ml",
+        "azeite de dendê",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "g",
+        "coentro",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Cozinhe a mandioca e bata com o leite de coco formando creme.",
+      "Refogue cebola, pimentão e tomate no dendê.",
+      "Junte o camarão e cozinhe rapidamente.",
+      "Misture o creme de mandioca e finalize com coentro."
+    ]
+  },
+  {
+    "id": "x22",
+    "meal": "almoco",
+    "name": "Galinhada fit",
+    "tag": "🍱 Meal prep",
+    "emoji": "🍚",
+    "hue": 50,
+    "kcal": 450,
+    "p": 40,
+    "c": 50,
+    "f": 9,
+    "ing": [
+      [
+        160,
+        "g",
+        "sobrecoxa sem pele",
+        "Carnes e ovos"
+      ],
+      [
+        80,
+        "g",
+        "arroz integral",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "milho verde",
+        "Mercearia"
+      ],
+      [
+        null,
+        "",
+        "açafrão",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "g",
+        "cheiro-verde",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Doure a sobrecoxa em cubos com cebola, alho e açafrão.",
+      "Junte o arroz e refogue rapidamente.",
+      "Adicione água quente, tomate e milho e cozinhe.",
+      "Finalize com cheiro-verde ao ponto do arroz."
+    ]
+  },
+  {
+    "id": "x23",
+    "meal": "lanche",
+    "name": "Panqueca de carne proteica",
+    "tag": "📱 TikTok",
+    "emoji": "🌮",
+    "hue": 30,
+    "kcal": 300,
+    "p": 30,
+    "c": 22,
+    "f": 10,
+    "ing": [
+      [
+        100,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "farinha de aveia",
+        "Mercearia"
+      ],
+      [
+        80,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        30,
+        "g",
+        "extrato de tomate",
+        "Temperos e molhos"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Bata ovo, aveia e leite formando a massa da panqueca.",
+      "Faça os discos finos em frigideira antiaderente.",
+      "Refogue a carne com cebola e extrato de tomate.",
+      "Recheie as panquecas e regue com o molho."
+    ]
+  },
+  {
+    "id": "x24",
+    "meal": "lanche",
+    "name": "Cuscuz proteico",
+    "tag": "🍱 Meal prep",
+    "emoji": "🌽",
+    "hue": 48,
+    "kcal": 280,
+    "p": 26,
+    "c": 30,
+    "f": 7,
+    "ing": [
+      [
+        80,
+        "g",
+        "flocão de milho",
+        "Mercearia"
+      ],
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        60,
+        "g",
+        "frango desfiado",
+        "Carnes e ovos"
+      ],
+      [
+        1,
+        "un",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "cheiro-verde",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Hidrate o flocão com sal e uma pitada de água.",
+      "Misture o frango desfiado, tomate e cheiro-verde.",
+      "Prense na cuscuzeira ou forma até firmar.",
+      "Sirva com ovos mexidos por cima."
+    ]
+  },
+  {
+    "id": "x25",
+    "meal": "janta",
+    "name": "Vaca atolada fit",
+    "tag": "🔥 Gostosa",
+    "emoji": "🥩",
+    "hue": 20,
+    "kcal": 470,
+    "p": 42,
+    "c": 35,
+    "f": 16,
+    "ing": [
+      [
+        180,
+        "g",
+        "músculo bovino",
+        "Carnes e ovos"
+      ],
+      [
+        250,
+        "g",
+        "mandioca",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        15,
+        "ml",
+        "azeite",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "g",
+        "cheiro-verde",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "louro",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Doure o músculo em cubos com cebola, alho e louro.",
+      "Cozinhe na pressão com água até ficar macio.",
+      "Junte a mandioca em pedaços e cozinhe até atolar.",
+      "Finalize com tomate e cheiro-verde."
+    ]
+  },
+  {
+    "id": "x26",
+    "meal": "janta",
+    "name": "Peixe na telha fit",
+    "tag": "🔥 Gostosa",
+    "emoji": "🐟",
+    "hue": 200,
+    "kcal": 380,
+    "p": 41,
+    "c": 16,
+    "f": 16,
+    "ing": [
+      [
+        190,
+        "g",
+        "filé de merluza",
+        "Carnes e ovos"
+      ],
+      [
+        1,
+        "un",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        0.5,
+        "un",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "queijo cottage",
+        "Laticínios e frios"
+      ],
+      [
+        20,
+        "ml",
+        "azeite",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "cheiro-verde",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Tempere a merluza com limão, sal e azeite.",
+      "Forre a telha com rodelas de cebola, tomate e pimentão.",
+      "Coloque o peixe e cubra com o cottage.",
+      "Asse no forno por 20 min e finalize com cheiro-verde."
+    ]
+  },
+  {
+    "id": "x27",
+    "meal": "cafe",
+    "name": "Waffle Proteico Salgado de Frango",
+    "tag": "🔥 Gostosa",
+    "emoji": "🧇",
+    "hue": 35,
+    "kcal": 370,
+    "p": 32,
+    "c": 21,
+    "f": 18,
+    "ing": [
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        30,
+        "g",
+        "farinha de aveia",
+        "Mercearia"
+      ],
+      [
+        20,
+        "g",
+        "queijo mussarela",
+        "Laticínios e frios"
+      ],
+      [
+        40,
+        "g",
+        "frango desfiado",
+        "Carnes e ovos"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Bata os ovos com a farinha de aveia e o sal até formar massa homogênea.",
+      "Misture o frango desfiado e a mussarela na massa.",
+      "Despeje na máquina de waffle quente e feche por 4 a 5 minutos.",
+      "Sirva dourado e crocante."
+    ]
+  },
+  {
+    "id": "x28",
+    "meal": "cafe",
+    "name": "Burrito de Café da Manhã",
+    "tag": "🔥 Gostosa",
+    "emoji": "🌯",
+    "hue": 15,
+    "kcal": 380,
+    "p": 32,
+    "c": 22,
+    "f": 19,
+    "ing": [
+      [
+        1,
+        "un",
+        "tortilla integral",
+        "Mercearia"
+      ],
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "frango desfiado",
+        "Carnes e ovos"
+      ],
+      [
+        20,
+        "g",
+        "queijo mussarela",
+        "Laticínios e frios"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Mexa os ovos na frigideira com um pouco de sal até ficarem cremosos.",
+      "Aqueça a tortilla e recheie com os ovos, o frango e o queijo.",
+      "Enrole apertado dobrando as laterais.",
+      "Grelhe o burrito na frigideira 1 minuto de cada lado para selar."
+    ]
+  },
+  {
+    "id": "x29",
+    "meal": "cafe",
+    "name": "Cottage Bowl Salgado",
+    "emoji": "🥣",
+    "hue": 120,
+    "kcal": 296,
+    "p": 34,
+    "c": 11,
+    "f": 11,
+    "ing": [
+      [
+        200,
+        "g",
+        "queijo cottage",
+        "Laticínios e frios"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pepino",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "orégano",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Cozinhe o ovo por 8 minutos, descasque e corte ao meio.",
+      "Pique o tomate e o pepino em cubinhos.",
+      "Monte o cottage na tigela e disponha o ovo e os legumes por cima.",
+      "Finalize com orégano e uma pitada de sal."
+    ]
+  },
+  {
+    "id": "x30",
+    "meal": "cafe",
+    "name": "Muffins de Ovo com Espinafre",
+    "tag": "🔥 Gostosa",
+    "emoji": "🧁",
+    "hue": 50,
+    "kcal": 350,
+    "p": 31,
+    "c": 5,
+    "f": 23,
+    "ing": [
+      [
+        3,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "espinafre",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "queijo mussarela",
+        "Laticínios e frios"
+      ],
+      [
+        30,
+        "g",
+        "peito de peru",
+        "Laticínios e frios"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Bata os ovos com sal e misture o espinafre picado, o queijo e o peito de peru.",
+      "Distribua a mistura em forminhas de muffin untadas.",
+      "Asse em forno a 180C por 18 a 20 minutos até firmar.",
+      "Espere amornar e desenforme."
+    ]
+  },
+  {
+    "id": "x31",
+    "meal": "cafe",
+    "name": "Smoothie Proteico de Banana e Aveia",
+    "emoji": "🥤",
+    "hue": 280,
+    "kcal": 374,
+    "p": 35,
+    "c": 53,
+    "f": 4,
+    "ing": [
+      [
+        1,
+        "scoop",
+        "whey protein",
+        "Suplementos"
+      ],
+      [
+        100,
+        "g",
+        "banana",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "aveia em flocos",
+        "Mercearia"
+      ],
+      [
+        150,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        null,
+        "",
+        "canela",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Coloque todos os ingredientes no liquidificador.",
+      "Bata por 1 minuto até ficar cremoso.",
+      "Ajuste a consistência com mais leite se preferir.",
+      "Sirva gelado com canela por cima."
+    ]
+  },
+  {
+    "id": "x32",
+    "meal": "cafe",
+    "name": "Pão de Queijo Fit de Frigideira",
+    "tag": "🔥 Gostosa",
+    "emoji": "🧀",
+    "hue": 45,
+    "kcal": 360,
+    "p": 25,
+    "c": 35,
+    "f": 14,
+    "ing": [
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "goma de tapioca",
+        "Mercearia"
+      ],
+      [
+        40,
+        "g",
+        "queijo minas",
+        "Laticínios e frios"
+      ],
+      [
+        15,
+        "g",
+        "whey protein",
+        "Suplementos"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Misture o ovo, a goma de tapioca, o whey e o sal em uma tigela.",
+      "Acrescente o queijo minas picado e mexa bem.",
+      "Despeje a massa em frigideira antiaderente quente.",
+      "Doure 3 minutos de cada lado em fogo baixo."
+    ]
+  },
+  {
+    "id": "x33",
+    "meal": "cafe",
+    "name": "Tapioca Recheada com Frango",
+    "emoji": "🫓",
+    "hue": 60,
+    "kcal": 280,
+    "p": 22,
+    "c": 33,
+    "f": 7,
+    "ing": [
+      [
+        40,
+        "g",
+        "goma de tapioca",
+        "Mercearia"
+      ],
+      [
+        60,
+        "g",
+        "frango desfiado",
+        "Carnes e ovos"
+      ],
+      [
+        20,
+        "g",
+        "queijo mussarela",
+        "Laticínios e frios"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Espalhe a goma peneirada na frigideira quente até formar o disco.",
+      "Quando firmar, vire a tapioca com cuidado.",
+      "Recheie com o frango desfiado e o queijo.",
+      "Dobre ao meio e sirva quente."
+    ]
+  },
+  {
+    "id": "x34",
+    "meal": "cafe",
+    "name": "Iogurte com Granola Caseira",
+    "emoji": "🥛",
+    "hue": 25,
+    "kcal": 345,
+    "p": 31,
+    "c": 32,
+    "f": 10,
+    "ing": [
+      [
+        150,
+        "g",
+        "iogurte natural desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        30,
+        "g",
+        "granola",
+        "Mercearia"
+      ],
+      [
+        15,
+        "g",
+        "whey protein",
+        "Suplementos"
+      ],
+      [
+        50,
+        "g",
+        "morango",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Misture o whey ao iogurte até dissolver bem.",
+      "Coloque a mistura em uma tigela.",
+      "Cubra com a granola caseira e os morangos picados.",
+      "Sirva imediatamente para manter a granola crocante."
+    ]
+  },
+  {
+    "id": "x35",
+    "meal": "cafe",
+    "name": "Torrada com Ricota, Ovo e Tomate",
+    "emoji": "🍞",
+    "hue": 200,
+    "kcal": 379,
+    "p": 25,
+    "c": 25,
+    "f": 18,
+    "ing": [
+      [
+        2,
+        "fatia",
+        "pão integral",
+        "Mercearia"
+      ],
+      [
+        60,
+        "g",
+        "ricota",
+        "Laticínios e frios"
+      ],
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        50,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Torre as fatias de pão até ficarem crocantes.",
+      "Amasse a ricota com sal e espalhe sobre as torradas.",
+      "Frite os ovos em frigideira antiaderente.",
+      "Monte o ovo e as rodelas de tomate por cima."
+    ]
+  },
+  {
+    "id": "x36",
+    "meal": "cafe",
+    "name": "Mingau Salgado de Aveia com Ovo",
+    "emoji": "🍲",
+    "hue": 90,
+    "kcal": 354,
+    "p": 32,
+    "c": 28,
+    "f": 13,
+    "ing": [
+      [
+        30,
+        "g",
+        "aveia em flocos",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        150,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        40,
+        "g",
+        "frango desfiado",
+        "Carnes e ovos"
+      ],
+      [
+        20,
+        "g",
+        "queijo mussarela",
+        "Laticínios e frios"
+      ]
+    ],
+    "steps": [
+      "Cozinhe a aveia com o leite em fogo baixo até engrossar.",
+      "Adicione o frango desfiado e o queijo, mexendo bem.",
+      "Abra um espaço no centro e cozinhe o ovo dentro do mingau.",
+      "Tempere com sal e sirva quente."
+    ]
+  },
+  {
+    "id": "x37",
+    "meal": "cafe",
+    "name": "Chia Pudding Proteico",
+    "tag": "🌱 Veg",
+    "emoji": "🍮",
+    "hue": 270,
+    "kcal": 337,
+    "p": 35,
+    "c": 29,
+    "f": 10,
+    "ing": [
+      [
+        25,
+        "g",
+        "semente de chia",
+        "Mercearia"
+      ],
+      [
+        200,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        1,
+        "scoop",
+        "whey protein",
+        "Suplementos"
+      ],
+      [
+        50,
+        "g",
+        "frutas vermelhas",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Dissolva o whey no leite mexendo bem.",
+      "Adicione a chia e mexa para não empelotar.",
+      "Leve à geladeira por no mínimo 4 horas ou de um dia para o outro.",
+      "Sirva com as frutas vermelhas por cima."
+    ]
+  },
+  {
+    "id": "x38",
+    "meal": "cafe",
+    "name": "Protein Pancake de Chocolate",
+    "tag": "📱 TikTok",
+    "emoji": "🥞",
+    "hue": 20,
+    "kcal": 349,
+    "p": 36,
+    "c": 37,
+    "f": 10,
+    "ing": [
+      [
+        1,
+        "scoop",
+        "whey protein",
+        "Suplementos"
+      ],
+      [
+        20,
+        "g",
+        "aveia em flocos",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        60,
+        "g",
+        "banana",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "cacau em pó",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Amasse a banana e misture com o ovo, o whey, a aveia e o cacau.",
+      "Bata até formar uma massa homogênea.",
+      "Faça panquecas pequenas em frigideira antiaderente quente.",
+      "Doure 2 minutos de cada lado e empilhe."
+    ]
+  },
+  {
+    "id": "x39",
+    "meal": "cafe",
+    "name": "Shakshuka de Grão-de-Bico",
+    "tag": "🌱 Veg",
+    "emoji": "🍳",
+    "hue": 5,
+    "kcal": 357,
+    "p": 23,
+    "c": 29,
+    "f": 18,
+    "ing": [
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        200,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        60,
+        "g",
+        "grão-de-bico cozido",
+        "Mercearia"
+      ],
+      [
+        30,
+        "g",
+        "queijo branco",
+        "Laticínios e frios"
+      ]
+    ],
+    "steps": [
+      "Refogue o pimentão e o tomate picados até formar um molho.",
+      "Junte o grão-de-bico e tempere com sal e páprica.",
+      "Abra espaços no molho e quebre os ovos dentro.",
+      "Tampe e cozinhe até as claras firmarem, finalize com queijo esfarelado."
+    ]
+  },
+  {
+    "id": "x40",
+    "meal": "cafe",
+    "name": "Overnight Oats de Morango",
+    "emoji": "🍓",
+    "hue": 340,
+    "kcal": 349,
+    "p": 35,
+    "c": 43,
+    "f": 5,
+    "ing": [
+      [
+        40,
+        "g",
+        "aveia em flocos",
+        "Mercearia"
+      ],
+      [
+        1,
+        "scoop",
+        "whey protein",
+        "Suplementos"
+      ],
+      [
+        150,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        80,
+        "g",
+        "morango",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Misture a aveia, o whey e o leite em um pote com tampa.",
+      "Adicione metade dos morangos picados e mexa.",
+      "Leve à geladeira de um dia para o outro.",
+      "Sirva gelado com o restante dos morangos por cima."
+    ]
+  },
+  {
+    "id": "x41",
+    "meal": "lanche",
+    "name": "Petit gâteau fit",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍫",
+    "hue": 25,
+    "kcal": 215,
+    "p": 28,
+    "c": 13,
+    "f": 6,
+    "ing": [
+      [
+        30,
+        "g",
+        "whey chocolate",
+        "Suplementos"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        10,
+        "g",
+        "cacau em pó",
+        "Mercearia"
+      ],
+      [
+        30,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        3,
+        "g",
+        "fermento em pó",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "adoçante",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Misture o ovo, o leite, o whey, o cacau e o adoçante até virar uma massa lisa.",
+      "Acrescente o fermento e mexa rapidamente.",
+      "Despeje em uma forminha untada e leve ao forno a 200°C por 8 a 10 minutos.",
+      "O centro deve ficar molinho. Desenforme e sirva quente."
+    ]
+  },
+  {
+    "id": "x42",
+    "meal": "lanche",
+    "name": "Torta de limão proteica",
+    "tag": "📱 TikTok",
+    "emoji": "🍋",
+    "hue": 55,
+    "kcal": 225,
+    "p": 26,
+    "c": 18,
+    "f": 4,
+    "ing": [
+      [
+        150,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ],
+      [
+        20,
+        "g",
+        "whey baunilha",
+        "Suplementos"
+      ],
+      [
+        30,
+        "ml",
+        "suco de limão",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "farelo de aveia",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "adoçante",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Misture o farelo de aveia com um pouco de adoçante e forre o fundo de um pote como base.",
+      "Bata o iogurte com o whey, o suco de limão e o adoçante até encorpar.",
+      "Despeje o creme sobre a base e alise por cima.",
+      "Leve à geladeira por pelo menos 1 hora antes de servir."
+    ]
+  },
+  {
+    "id": "x43",
+    "meal": "lanche",
+    "name": "Beijinho fit",
+    "emoji": "🥥",
+    "hue": 40,
+    "kcal": 180,
+    "p": 17,
+    "c": 14,
+    "f": 6,
+    "ing": [
+      [
+        120,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ],
+      [
+        15,
+        "g",
+        "whey baunilha",
+        "Suplementos"
+      ],
+      [
+        20,
+        "g",
+        "leite em pó desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        15,
+        "g",
+        "coco ralado",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "adoçante",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Misture o iogurte, o whey e o leite em pó até formar uma massa firme.",
+      "Adicione metade do coco ralado e o adoçante e mexa bem.",
+      "Leve à geladeira por 30 minutos para firmar.",
+      "Faça bolinhas e passe no coco ralado restante."
+    ]
+  },
+  {
+    "id": "x44",
+    "meal": "lanche",
+    "name": "Pudim de chocolate proteico",
+    "emoji": "🍮",
+    "hue": 20,
+    "kcal": 175,
+    "p": 25,
+    "c": 11,
+    "f": 3,
+    "ing": [
+      [
+        30,
+        "g",
+        "whey chocolate",
+        "Suplementos"
+      ],
+      [
+        200,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        8,
+        "g",
+        "gelatina sem sabor",
+        "Mercearia"
+      ],
+      [
+        8,
+        "g",
+        "cacau em pó",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "adoçante",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Dissolva a gelatina sem sabor em um pouco de leite morno.",
+      "Bata o restante do leite com o whey, o cacau e o adoçante.",
+      "Junte a gelatina dissolvida e misture bem.",
+      "Despeje em uma forminha e leve à geladeira por 3 horas até firmar."
+    ]
+  },
+  {
+    "id": "x45",
+    "meal": "lanche",
+    "name": "Pavê proteico",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍰",
+    "hue": 35,
+    "kcal": 250,
+    "p": 23,
+    "c": 22,
+    "f": 7,
+    "ing": [
+      [
+        150,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ],
+      [
+        20,
+        "g",
+        "whey baunilha",
+        "Suplementos"
+      ],
+      [
+        10,
+        "g",
+        "cacau em pó",
+        "Mercearia"
+      ],
+      [
+        30,
+        "g",
+        "aveia em flocos",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "adoçante",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Misture o iogurte com o whey e o adoçante para o creme branco.",
+      "Separe metade do creme e adicione o cacau para o creme de chocolate.",
+      "Monte em camadas em um pote: aveia, creme branco, aveia, creme de chocolate.",
+      "Finalize com cacau polvilhado e gele por 1 hora."
+    ]
+  },
+  {
+    "id": "x46",
+    "meal": "lanche",
+    "name": "Banana toffee proteica",
+    "emoji": "🍌",
+    "hue": 48,
+    "kcal": 280,
+    "p": 20,
+    "c": 30,
+    "f": 9,
+    "ing": [
+      [
+        1,
+        "un",
+        "banana",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "whey baunilha",
+        "Suplementos"
+      ],
+      [
+        15,
+        "g",
+        "pasta de amendoim",
+        "Mercearia"
+      ],
+      [
+        100,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ],
+      [
+        null,
+        "g",
+        "canela em pó",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Corte a banana em rodelas e grelhe em frigideira antiaderente até dourar.",
+      "Misture o iogurte com o whey até virar um creme.",
+      "Monte em um pote alternando creme e banana grelhada.",
+      "Regue com a pasta de amendoim aquecida e polvilhe canela."
+    ]
+  },
+  {
+    "id": "x47",
+    "meal": "lanche",
+    "name": "Protein fudge",
+    "tag": "📱 TikTok",
+    "emoji": "🟤",
+    "hue": 15,
+    "kcal": 200,
+    "p": 18,
+    "c": 10,
+    "f": 10,
+    "ing": [
+      [
+        25,
+        "g",
+        "whey chocolate",
+        "Suplementos"
+      ],
+      [
+        20,
+        "g",
+        "pasta de amendoim",
+        "Mercearia"
+      ],
+      [
+        8,
+        "g",
+        "cacau em pó",
+        "Mercearia"
+      ],
+      [
+        30,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ]
+    ],
+    "steps": [
+      "Misture o whey, o cacau e a pasta de amendoim em uma tigela.",
+      "Adicione o leite aos poucos até formar uma massa moldável.",
+      "Espalhe em uma forminha forrada e alise por cima.",
+      "Leve ao congelador por 30 minutos e corte em quadradinhos."
+    ]
+  },
+  {
+    "id": "x48",
+    "meal": "lanche",
+    "name": "Panqueca doce recheada",
+    "emoji": "🥞",
+    "hue": 42,
+    "kcal": 290,
+    "p": 25,
+    "c": 30,
+    "f": 8,
+    "ing": [
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        30,
+        "g",
+        "aveia em flocos",
+        "Mercearia"
+      ],
+      [
+        15,
+        "g",
+        "whey baunilha",
+        "Suplementos"
+      ],
+      [
+        1,
+        "un",
+        "banana",
+        "Hortifruti"
+      ],
+      [
+        100,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ]
+    ],
+    "steps": [
+      "Bata o ovo, a aveia, o whey e metade da banana no liquidificador.",
+      "Faça as panquecas em frigideira antiaderente dos dois lados.",
+      "Recheie com o iogurte grego e o restante da banana em rodelas.",
+      "Dobre a panqueca e sirva em seguida."
+    ]
+  },
+  {
+    "id": "x49",
+    "meal": "lanche",
+    "name": "Gelatina proteica",
+    "emoji": "🍧",
+    "hue": 340,
+    "kcal": 150,
+    "p": 20,
+    "c": 8,
+    "f": 2,
+    "ing": [
+      [
+        15,
+        "g",
+        "gelatina em pó",
+        "Mercearia"
+      ],
+      [
+        20,
+        "g",
+        "whey baunilha",
+        "Suplementos"
+      ],
+      [
+        100,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ],
+      [
+        8,
+        "g",
+        "gelatina sem sabor",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Prepare a gelatina de fruta conforme a embalagem e deixe amornar.",
+      "Bata o iogurte com o whey até ficar cremoso.",
+      "Misture o iogurte batido à gelatina ainda líquida.",
+      "Distribua em taças e leve à geladeira por 3 horas até firmar."
+    ]
+  },
+  {
+    "id": "x50",
+    "meal": "lanche",
+    "name": "Cookies proteicos",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍪",
+    "hue": 33,
+    "kcal": 185,
+    "p": 16,
+    "c": 15,
+    "f": 7,
+    "ing": [
+      [
+        40,
+        "g",
+        "aveia em flocos",
+        "Mercearia"
+      ],
+      [
+        20,
+        "g",
+        "whey baunilha",
+        "Suplementos"
+      ],
+      [
+        15,
+        "g",
+        "pasta de amendoim",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        15,
+        "g",
+        "gotas de chocolate",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Misture a aveia, o whey, a pasta de amendoim e o ovo até formar a massa.",
+      "Acrescente as gotas de chocolate e mexa.",
+      "Modele os cookies e disponha em uma assadeira forrada.",
+      "Asse a 180°C por 12 a 15 minutos até dourar as bordas."
+    ]
+  },
+  {
+    "id": "x51",
+    "meal": "lanche",
+    "name": "Dadinho de leite ninho fit",
+    "tag": "📱 TikTok",
+    "emoji": "🥛",
+    "hue": 210,
+    "kcal": 190,
+    "p": 18,
+    "c": 16,
+    "f": 4,
+    "ing": [
+      [
+        120,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ],
+      [
+        20,
+        "g",
+        "leite em pó desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        15,
+        "g",
+        "whey baunilha",
+        "Suplementos"
+      ],
+      [
+        8,
+        "g",
+        "gelatina sem sabor",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "adoçante",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Dissolva a gelatina sem sabor em um pouco de leite morno.",
+      "Bata o iogurte com o leite em pó, o whey e o adoçante.",
+      "Junte a gelatina e misture bem.",
+      "Despeje em um pote raso, gele por 4 horas e corte em cubinhos."
+    ]
+  },
+  {
+    "id": "x52",
+    "meal": "lanche",
+    "name": "Açaí bowl proteico",
+    "tag": "📱 TikTok",
+    "emoji": "🍇",
+    "hue": 280,
+    "kcal": 285,
+    "p": 21,
+    "c": 34,
+    "f": 7,
+    "ing": [
+      [
+        100,
+        "g",
+        "polpa de açaí",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "whey baunilha",
+        "Suplementos"
+      ],
+      [
+        1,
+        "un",
+        "banana",
+        "Hortifruti"
+      ],
+      [
+        25,
+        "g",
+        "granola",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "adoçante",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Bata a polpa de açaí com o whey, metade da banana e o adoçante até ficar cremoso.",
+      "Despeje o creme grosso em uma tigela.",
+      "Cubra com o restante da banana em rodelas e a granola.",
+      "Sirva imediatamente bem gelado."
+    ]
+  },
+  {
+    "id": "x53",
+    "meal": "almoco",
+    "name": "Frango tikka masala fit",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍛",
+    "hue": 25,
+    "kcal": 470,
+    "p": 46,
+    "c": 38,
+    "f": 13,
+    "ing": [
+      [
+        180,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        120,
+        "g",
+        "iogurte natural desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        200,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "gengibre",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "g",
+        "garam masala",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "curry em pó",
+        "Temperos e molhos"
+      ],
+      [
+        60,
+        "g",
+        "arroz integral",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Corte o frango em cubos e marine com metade do iogurte, alho, gengibre e temperos por 15 min.",
+      "Sele o frango numa frigideira quente até dourar e reserve.",
+      "Refogue cebola, junte o tomate batido e cozinhe até formar molho encorpado.",
+      "Volte o frango, misture o restante do iogurte e ajuste o sal; sirva com o arroz."
+    ]
+  },
+  {
+    "id": "x54",
+    "meal": "janta",
+    "name": "Curry de grão-de-bico",
+    "tag": "🌱 Veg",
+    "emoji": "🫘",
+    "hue": 40,
+    "kcal": 420,
+    "p": 32,
+    "c": 55,
+    "f": 10,
+    "ing": [
+      [
+        1,
+        "lata",
+        "grão-de-bico",
+        "Mercearia"
+      ],
+      [
+        200,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        90,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "gengibre",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "g",
+        "curry em pó",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "cúrcuma",
+        "Temperos e molhos"
+      ],
+      [
+        30,
+        "g",
+        "proteína isolada sem sabor",
+        "Suplementos"
+      ],
+      [
+        50,
+        "g",
+        "espinafre",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Refogue cebola, alho e gengibre com cominho, curry e cúrcuma.",
+      "Adicione o tomate batido e cozinhe até apurar.",
+      "Junte o grão-de-bico escorrido e um pouco de líquido; cozinhe 10 min.",
+      "Desligue, incorpore o espinafre e a proteína dissolvida fora do fogo forte."
+    ]
+  },
+  {
+    "id": "x55",
+    "meal": "almoco",
+    "name": "Dal de lentilha",
+    "tag": "🌱 Veg",
+    "emoji": "🥣",
+    "hue": 50,
+    "kcal": 430,
+    "p": 33,
+    "c": 60,
+    "f": 8,
+    "ing": [
+      [
+        120,
+        "g",
+        "lentilha",
+        "Mercearia"
+      ],
+      [
+        150,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "gengibre",
+        "Hortifruti"
+      ],
+      [
+        4,
+        "g",
+        "cúrcuma",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        2,
+        "g",
+        "coentro em pó",
+        "Temperos e molhos"
+      ],
+      [
+        25,
+        "g",
+        "proteína isolada sem sabor",
+        "Suplementos"
+      ]
+    ],
+    "steps": [
+      "Cozinhe a lentilha com a cúrcuma até ficar macia e cremosa.",
+      "À parte, refogue cebola, alho, gengibre e cominho.",
+      "Junte o tomate picado ao refogado e cozinhe até desmanchar.",
+      "Misture tudo à lentilha, ajuste o sal e finalize com a proteína dissolvida."
+    ]
+  },
+  {
+    "id": "x56",
+    "meal": "janta",
+    "name": "Kofta de patinho assada",
+    "tag": "🍱 Meal prep",
+    "emoji": "🧆",
+    "hue": 15,
+    "kcal": 400,
+    "p": 42,
+    "c": 12,
+    "f": 19,
+    "ing": [
+      [
+        200,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        60,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        4,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "canela",
+        "Temperos e molhos"
+      ],
+      [
+        15,
+        "g",
+        "salsa",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "farinha de aveia",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Misture a carne com cebola ralada, alho, ovo, salsa e especiarias.",
+      "Junte a farinha de aveia e modele em formato de charutos alongados.",
+      "Disponha numa assadeira e asse a 200°C por cerca de 20 min, virando na metade.",
+      "Sirva com salada ou iogurte temperado."
+    ]
+  },
+  {
+    "id": "x57",
+    "meal": "almoco",
+    "name": "Kebab de frango no espeto",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍢",
+    "hue": 30,
+    "kcal": 440,
+    "p": 48,
+    "c": 30,
+    "f": 12,
+    "ing": [
+      [
+        200,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "g",
+        "iogurte natural desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        100,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        70,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pão sírio integral",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Marine cubos de frango com iogurte, alho, páprica, cominho e limão por 20 min.",
+      "Monte os espetos alternando frango, pimentão e cebola.",
+      "Grelhe na frigideira ou forno alto até dourar por todos os lados.",
+      "Sirva com o pão sírio aquecido."
+    ]
+  },
+  {
+    "id": "x58",
+    "meal": "almoco",
+    "name": "Shawarma fit de frango",
+    "tag": "📱 TikTok",
+    "emoji": "🌯",
+    "hue": 20,
+    "kcal": 460,
+    "p": 47,
+    "c": 40,
+    "f": 12,
+    "ing": [
+      [
+        200,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        4,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        2,
+        "g",
+        "canela",
+        "Temperos e molhos"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        60,
+        "g",
+        "pão sírio integral",
+        "Mercearia"
+      ],
+      [
+        80,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pepino",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "g",
+        "iogurte natural desnatado",
+        "Laticínios e frios"
+      ]
+    ],
+    "steps": [
+      "Tempere o frango em tiras com páprica, cominho, canela, alho e limão.",
+      "Grelhe em frigideira quente até dourar e ficar suculento.",
+      "Misture o iogurte com um pouco de alho e limão para o molho.",
+      "Recheie o pão com o frango, tomate, pepino e regue com o molho."
+    ]
+  },
+  {
+    "id": "x59",
+    "meal": "janta",
+    "name": "Kibe assado de patinho",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥙",
+    "hue": 35,
+    "kcal": 430,
+    "p": 40,
+    "c": 35,
+    "f": 14,
+    "ing": [
+      [
+        180,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        80,
+        "g",
+        "trigo para quibe",
+        "Mercearia"
+      ],
+      [
+        60,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        15,
+        "g",
+        "hortelã",
+        "Hortifruti"
+      ],
+      [
+        4,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "pimenta síria",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Hidrate o trigo em água por 30 min e esprema bem para tirar o excesso.",
+      "Processe o trigo com a carne, cebola, hortelã e especiarias até ligar.",
+      "Espalhe numa assadeira, marque losangos e regue com limão.",
+      "Asse a 200°C por cerca de 25 min até dourar."
+    ]
+  },
+  {
+    "id": "x60",
+    "meal": "lanche",
+    "name": "Homus com frango desfiado",
+    "tag": "🍱 Meal prep",
+    "emoji": "🫓",
+    "hue": 45,
+    "kcal": 300,
+    "p": 28,
+    "c": 25,
+    "f": 10,
+    "ing": [
+      [
+        120,
+        "g",
+        "grão-de-bico",
+        "Mercearia"
+      ],
+      [
+        15,
+        "g",
+        "tahine",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        3,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        100,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        3,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Bata o grão-de-bico cozido com tahine, limão, alho e cominho até ficar cremoso.",
+      "Tempere e grelhe o frango, depois desfie em tiras.",
+      "Espalhe o homus no prato e cubra com o frango.",
+      "Finalize com páprica polvilhada por cima."
+    ]
+  },
+  {
+    "id": "x61",
+    "meal": "lanche",
+    "name": "Falafel assado",
+    "tag": "🌱 Veg",
+    "emoji": "🧆",
+    "hue": 90,
+    "kcal": 260,
+    "p": 18,
+    "c": 32,
+    "f": 7,
+    "ing": [
+      [
+        120,
+        "g",
+        "grão-de-bico",
+        "Mercearia"
+      ],
+      [
+        50,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "salsa",
+        "Hortifruti"
+      ],
+      [
+        4,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        2,
+        "g",
+        "coentro em pó",
+        "Temperos e molhos"
+      ],
+      [
+        20,
+        "g",
+        "farinha de grão-de-bico",
+        "Mercearia"
+      ],
+      [
+        15,
+        "g",
+        "proteína isolada sem sabor",
+        "Suplementos"
+      ]
+    ],
+    "steps": [
+      "Processe o grão-de-bico cru demolhado com cebola, alho, salsa e especiarias.",
+      "Junte a farinha e a proteína até dar liga; modele bolinhas.",
+      "Disponha na assadeira e pincele com pouco azeite.",
+      "Asse a 200°C por 25 min, virando na metade, até dourar."
+    ]
+  },
+  {
+    "id": "x62",
+    "meal": "almoco",
+    "name": "Tabule com frango grelhado",
+    "tag": "🌱 Veg",
+    "emoji": "🥗",
+    "hue": 110,
+    "kcal": 420,
+    "p": 42,
+    "c": 40,
+    "f": 10,
+    "ing": [
+      [
+        60,
+        "g",
+        "trigo para quibe",
+        "Mercearia"
+      ],
+      [
+        150,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "salsa",
+        "Hortifruti"
+      ],
+      [
+        15,
+        "g",
+        "hortelã",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pepino",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        180,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        4,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Hidrate o trigo em água por 30 min e escorra bem.",
+      "Misture o trigo com tomate, pepino, salsa e hortelã picados e limão.",
+      "Tempere o frango com cominho e grelhe até dourar; fatie.",
+      "Sirva o tabule com o frango por cima."
+    ]
+  },
+  {
+    "id": "x63",
+    "meal": "cafe",
+    "name": "Iogurte com especiarias e ovo",
+    "tag": "📱 TikTok",
+    "emoji": "🥛",
+    "hue": 200,
+    "kcal": 300,
+    "p": 30,
+    "c": 20,
+    "f": 11,
+    "ing": [
+      [
+        200,
+        "g",
+        "iogurte natural desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        3,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        2,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ],
+      [
+        50,
+        "g",
+        "pepino",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "hortelã",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Cozinhe os ovos por 8 min, descasque e corte ao meio.",
+      "Misture o iogurte com alho ralado, hortelã, cominho e sal.",
+      "Rale o pepino, esprema e incorpore ao iogurte.",
+      "Sirva os ovos sobre o raita e finalize com páprica."
+    ]
+  },
+  {
+    "id": "x64",
+    "meal": "cafe",
+    "name": "Ovos mexidos à indiana",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍳",
+    "hue": 55,
+    "kcal": 320,
+    "p": 30,
+    "c": 15,
+    "f": 17,
+    "ing": [
+      [
+        3,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        50,
+        "g",
+        "clara de ovo",
+        "Carnes e ovos"
+      ],
+      [
+        80,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        60,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        3,
+        "g",
+        "cúrcuma",
+        "Temperos e molhos"
+      ],
+      [
+        3,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        10,
+        "g",
+        "coentro",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Refogue cebola e alho com cúrcuma e cominho até dourar.",
+      "Adicione o tomate picado e cozinhe até amaciar.",
+      "Junte os ovos batidos com a clara e mexa em fogo baixo.",
+      "Finalize com coentro fresco e sirva quente."
+    ]
+  },
+  {
+    "id": "x65",
+    "meal": "cafe",
+    "name": "Shakshuka proteica",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍳",
+    "hue": 12,
+    "kcal": 320,
+    "p": 23,
+    "c": 15,
+    "f": 18,
+    "ing": [
+      [
+        3,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        150,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "pimentão vermelho",
+        "Hortifruti"
+      ],
+      [
+        60,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "azeite",
+        "Mercearia"
+      ],
+      [
+        1,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Refogue cebola, alho e pimentão no azeite até murchar.",
+      "Junte o tomate picado, páprica e cominho e cozinhe até virar molho.",
+      "Abra buracos no molho e quebre os ovos dentro.",
+      "Tampe e cozinhe em fogo baixo até as claras firmarem."
+    ]
+  },
+  {
+    "id": "x66",
+    "meal": "cafe",
+    "name": "Frittata de espinafre e ricota",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥧",
+    "hue": 95,
+    "kcal": 300,
+    "p": 26,
+    "c": 7,
+    "f": 19,
+    "ing": [
+      [
+        3,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        60,
+        "g",
+        "ricota",
+        "Laticínios e frios"
+      ],
+      [
+        50,
+        "g",
+        "espinafre",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "tomate seco",
+        "Mercearia"
+      ],
+      [
+        5,
+        "ml",
+        "azeite",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Bata os ovos com a ricota e o sal.",
+      "Refogue cebola e espinafre no azeite até murchar.",
+      "Despeje os ovos na frigideira, junte o tomate seco e mexa levemente.",
+      "Tampe e cozinhe em fogo baixo até dourar por baixo, depois vire."
+    ]
+  },
+  {
+    "id": "x67",
+    "meal": "almoco",
+    "name": "Macarrão proteico com frango",
+    "tag": "🍱 Meal prep",
+    "emoji": "🍝",
+    "hue": 30,
+    "kcal": 490,
+    "p": 43,
+    "c": 56,
+    "f": 9,
+    "ing": [
+      [
+        80,
+        "g",
+        "macarrão integral",
+        "Mercearia"
+      ],
+      [
+        130,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        150,
+        "g",
+        "molho de tomate",
+        "Temperos e molhos"
+      ],
+      [
+        40,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "azeite",
+        "Mercearia"
+      ],
+      [
+        2,
+        "g",
+        "manjericão",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Cozinhe o macarrão al dente na água com sal.",
+      "Sele o frango em cubos no azeite com alho e cebola.",
+      "Acrescente o molho de tomate e o manjericão e cozinhe 5 minutos.",
+      "Misture o macarrão ao molho e sirva quente."
+    ]
+  },
+  {
+    "id": "x68",
+    "meal": "janta",
+    "name": "Lasanha fit de abobrinha",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍆",
+    "hue": 110,
+    "kcal": 420,
+    "p": 39,
+    "c": 19,
+    "f": 20,
+    "ing": [
+      [
+        200,
+        "g",
+        "abobrinha",
+        "Hortifruti"
+      ],
+      [
+        130,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        150,
+        "g",
+        "molho de tomate",
+        "Temperos e molhos"
+      ],
+      [
+        70,
+        "g",
+        "ricota",
+        "Laticínios e frios"
+      ],
+      [
+        30,
+        "g",
+        "mussarela",
+        "Laticínios e frios"
+      ],
+      [
+        40,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Fatie a abobrinha no comprimento e grelhe rápido para secar.",
+      "Refogue a carne com cebola e alho e junte o molho de tomate.",
+      "Monte camadas de abobrinha, carne e ricota num refratário.",
+      "Cubra com mussarela e leve ao forno até gratinar."
+    ]
+  },
+  {
+    "id": "x69",
+    "meal": "almoco",
+    "name": "Frango caprese",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍅",
+    "hue": 5,
+    "kcal": 400,
+    "p": 48,
+    "c": 8,
+    "f": 18,
+    "ing": [
+      [
+        160,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "mussarela",
+        "Laticínios e frios"
+      ],
+      [
+        100,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "un",
+        "manjericão",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "azeite",
+        "Mercearia"
+      ],
+      [
+        5,
+        "ml",
+        "vinagre balsâmico",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Abra o filé de frango, tempere e grelhe dos dois lados.",
+      "Cubra com fatias de tomate e mussarela.",
+      "Tampe até derreter o queijo.",
+      "Finalize com manjericão, azeite e balsâmico."
+    ]
+  },
+  {
+    "id": "x70",
+    "meal": "janta",
+    "name": "Almôndegas ao sugo",
+    "tag": "🍱 Meal prep",
+    "emoji": "🧆",
+    "hue": 18,
+    "kcal": 430,
+    "p": 41,
+    "c": 18,
+    "f": 20,
+    "ing": [
+      [
+        160,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        20,
+        "g",
+        "farinha de aveia",
+        "Mercearia"
+      ],
+      [
+        180,
+        "g",
+        "molho de tomate",
+        "Temperos e molhos"
+      ],
+      [
+        40,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "g",
+        "orégano",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Misture a carne com ovo, aveia, cebola picada e sal.",
+      "Modele as almôndegas com as mãos.",
+      "Doure as almôndegas na frigideira antiaderente.",
+      "Junte o molho de tomate e orégano e cozinhe 10 minutos."
+    ]
+  },
+  {
+    "id": "x71",
+    "meal": "almoco",
+    "name": "Risoto fit de frango",
+    "emoji": "🍚",
+    "hue": 48,
+    "kcal": 470,
+    "p": 38,
+    "c": 60,
+    "f": 8,
+    "ing": [
+      [
+        70,
+        "g",
+        "arroz arbóreo",
+        "Mercearia"
+      ],
+      [
+        130,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        200,
+        "ml",
+        "caldo de legumes",
+        "Temperos e molhos"
+      ],
+      [
+        15,
+        "g",
+        "queijo parmesão",
+        "Laticínios e frios"
+      ],
+      [
+        5,
+        "ml",
+        "azeite",
+        "Mercearia"
+      ],
+      [
+        30,
+        "g",
+        "ervilha",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Refogue cebola e o frango em cubos no azeite.",
+      "Junte o arroz e mexa por 1 minuto.",
+      "Adicione o caldo aos poucos, mexendo até o arroz ficar cremoso.",
+      "Finalize com ervilha e parmesão."
+    ]
+  },
+  {
+    "id": "x72",
+    "meal": "almoco",
+    "name": "Salada caesar com frango",
+    "tag": "🔥 Gostosa",
+    "emoji": "🥗",
+    "hue": 82,
+    "kcal": 400,
+    "p": 45,
+    "c": 20,
+    "f": 15,
+    "ing": [
+      [
+        150,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        120,
+        "g",
+        "alface",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "pão integral",
+        "Mercearia"
+      ],
+      [
+        80,
+        "g",
+        "iogurte natural",
+        "Laticínios e frios"
+      ],
+      [
+        15,
+        "g",
+        "queijo parmesão",
+        "Laticínios e frios"
+      ],
+      [
+        5,
+        "ml",
+        "mostarda",
+        "Temperos e molhos"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Grelhe o frango temperado e corte em tiras.",
+      "Torre o pão em cubos para os croutons.",
+      "Misture iogurte, mostarda, alho e parmesão para o molho.",
+      "Monte a alface com frango, croutons e o molho por cima."
+    ]
+  },
+  {
+    "id": "x73",
+    "meal": "janta",
+    "name": "Tilápia ao pesto",
+    "emoji": "🐟",
+    "hue": 130,
+    "kcal": 380,
+    "p": 41,
+    "c": 6,
+    "f": 20,
+    "ing": [
+      [
+        180,
+        "g",
+        "filé de tilápia",
+        "Carnes e ovos"
+      ],
+      [
+        15,
+        "g",
+        "manjericão",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "g",
+        "castanha de caju",
+        "Mercearia"
+      ],
+      [
+        15,
+        "g",
+        "queijo parmesão",
+        "Laticínios e frios"
+      ],
+      [
+        10,
+        "ml",
+        "azeite",
+        "Mercearia"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "sal",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Bata manjericão, castanha, alho, parmesão e azeite até virar pesto.",
+      "Tempere a tilápia e grelhe na frigideira antiaderente.",
+      "Espalhe o pesto sobre o peixe.",
+      "Aqueça mais 1 minuto e sirva."
+    ]
+  },
+  {
+    "id": "x74",
+    "meal": "almoco",
+    "name": "Bowl grego de frango",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥙",
+    "hue": 200,
+    "kcal": 460,
+    "p": 42,
+    "c": 36,
+    "f": 15,
+    "ing": [
+      [
+        130,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "g",
+        "grão de bico",
+        "Mercearia"
+      ],
+      [
+        80,
+        "g",
+        "pepino",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "g",
+        "iogurte natural",
+        "Laticínios e frios"
+      ],
+      [
+        30,
+        "g",
+        "queijo feta",
+        "Laticínios e frios"
+      ],
+      [
+        5,
+        "ml",
+        "azeite",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Tempere o frango com orégano e grelhe em cubos.",
+      "Pique pepino e tomate e escorra o grão de bico.",
+      "Monte a tigela com todos os ingredientes.",
+      "Regue com iogurte, azeite e finalize com feta."
+    ]
+  },
+  {
+    "id": "x75",
+    "meal": "janta",
+    "name": "Souvlaki de frango",
+    "tag": "📱 TikTok",
+    "emoji": "🍢",
+    "hue": 220,
+    "kcal": 390,
+    "p": 46,
+    "c": 12,
+    "f": 16,
+    "ing": [
+      [
+        170,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "g",
+        "iogurte natural",
+        "Laticínios e frios"
+      ],
+      [
+        60,
+        "g",
+        "pepino",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "ml",
+        "suco de limão",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "azeite",
+        "Mercearia"
+      ],
+      [
+        2,
+        "g",
+        "orégano",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Corte o frango em cubos e marine com limão, alho, azeite e orégano.",
+      "Espete os cubos e grelhe até dourar por todos os lados.",
+      "Rale o pepino e misture ao iogurte com alho para o tzatziki.",
+      "Sirva os espetinhos com o molho."
+    ]
+  },
+  {
+    "id": "x76",
+    "meal": "lanche",
+    "name": "Atum com feijão branco",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥫",
+    "hue": 40,
+    "kcal": 300,
+    "p": 32,
+    "c": 23,
+    "f": 6,
+    "ing": [
+      [
+        1,
+        "lata",
+        "atum em água",
+        "Mercearia"
+      ],
+      [
+        120,
+        "g",
+        "feijão branco",
+        "Mercearia"
+      ],
+      [
+        80,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "cebola roxa",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "ml",
+        "suco de limão",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "azeite",
+        "Mercearia"
+      ],
+      [
+        5,
+        "g",
+        "salsinha",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Escorra o atum e o feijão branco.",
+      "Pique tomate, cebola roxa e salsinha.",
+      "Misture tudo numa tigela.",
+      "Tempere com limão, azeite e sal e sirva frio."
+    ]
+  },
+  {
+    "id": "x77",
+    "meal": "cafe",
+    "name": "Ovos rancheros fit",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍳",
+    "hue": 18,
+    "kcal": 330,
+    "p": 19,
+    "c": 34,
+    "f": 13,
+    "ing": [
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        1,
+        "un",
+        "tortilla de milho",
+        "Mercearia"
+      ],
+      [
+        60,
+        "g",
+        "feijão preto",
+        "Mercearia"
+      ],
+      [
+        120,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "un",
+        "pimenta jalapeño",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "óleo",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "coentro",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Refogue cebola, alho e tomate picado com a pimenta até formar molho.",
+      "Aqueça o feijão e amasse levemente com um pouco do molho.",
+      "Frite os ovos no fio de óleo mantendo a gema mole.",
+      "Aqueça a tortilla, espalhe o feijão, cubra com o molho e os ovos e finalize com coentro."
+    ]
+  },
+  {
+    "id": "x78",
+    "meal": "cafe",
+    "name": "Burrito matinal de ovo e frango",
+    "tag": "🍱 Meal prep",
+    "emoji": "🌯",
+    "hue": 42,
+    "kcal": 345,
+    "p": 32,
+    "c": 27,
+    "f": 11,
+    "ing": [
+      [
+        1,
+        "un",
+        "tortilla de trigo",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "g",
+        "clara de ovo",
+        "Carnes e ovos"
+      ],
+      [
+        50,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        20,
+        "g",
+        "queijo muçarela",
+        "Laticínios e frios"
+      ],
+      [
+        40,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "ml",
+        "óleo",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Grelhe o frango em cubos temperado com páprica e sal.",
+      "Refogue pimentão e cebola, junte o frango e mexa os ovos com a clara na panela.",
+      "Aqueça a tortilla e recheie com a mistura e o queijo.",
+      "Enrole firme como burrito e sele na frigideira quente por 1 minuto de cada lado."
+    ]
+  },
+  {
+    "id": "x79",
+    "meal": "almoco",
+    "name": "Bowl mexicano de frango",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥗",
+    "hue": 95,
+    "kcal": 480,
+    "p": 45,
+    "c": 52,
+    "f": 11,
+    "ing": [
+      [
+        130,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        150,
+        "g",
+        "arroz",
+        "Mercearia"
+      ],
+      [
+        80,
+        "g",
+        "feijão preto",
+        "Mercearia"
+      ],
+      [
+        40,
+        "g",
+        "milho verde",
+        "Mercearia"
+      ],
+      [
+        60,
+        "g",
+        "alface",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        5,
+        "ml",
+        "óleo",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Tempere o frango em cubos com cominho, sal e limão e grelhe no fio de óleo.",
+      "Aqueça o arroz e o feijão preto temperados.",
+      "Monte o bowl com base de arroz, feijão, frango e milho.",
+      "Finalize com alface, tomate picado e um esguicho de limão."
+    ]
+  },
+  {
+    "id": "x80",
+    "meal": "almoco",
+    "name": "Enchiladas fit de frango",
+    "tag": "🔥 Gostosa",
+    "emoji": "🌶️",
+    "hue": 8,
+    "kcal": 515,
+    "p": 47,
+    "c": 40,
+    "f": 16,
+    "ing": [
+      [
+        2,
+        "un",
+        "tortilla de milho",
+        "Mercearia"
+      ],
+      [
+        130,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        200,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "queijo muçarela",
+        "Laticínios e frios"
+      ],
+      [
+        40,
+        "g",
+        "requeijão",
+        "Laticínios e frios"
+      ],
+      [
+        null,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "un",
+        "pimenta jalapeño",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Cozinhe e desfie o frango temperado com páprica e sal.",
+      "Bata tomate, cebola, alho e pimenta e reduza numa panela para o molho.",
+      "Recheie as tortillas com frango, enrole e disponha num refratário.",
+      "Cubra com o molho, o requeijão e o queijo e leve ao forno até gratinar."
+    ]
+  },
+  {
+    "id": "x81",
+    "meal": "almoco",
+    "name": "Chili con carne fit",
+    "tag": "🍱 Meal prep",
+    "emoji": "🫘",
+    "hue": 22,
+    "kcal": 470,
+    "p": 43,
+    "c": 38,
+    "f": 14,
+    "ing": [
+      [
+        150,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        120,
+        "g",
+        "feijão carioca",
+        "Mercearia"
+      ],
+      [
+        150,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "milho verde",
+        "Mercearia"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Refogue cebola, alho e pimentão e adicione a carne moída para dourar.",
+      "Junte cominho, páprica e o tomate picado e cozinhe até apurar.",
+      "Acrescente o feijão e o milho e deixe ferver por 10 minutos.",
+      "Ajuste o sal e sirva bem quente."
+    ]
+  },
+  {
+    "id": "x82",
+    "meal": "almoco",
+    "name": "Sopa azteca de frango",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍲",
+    "hue": 30,
+    "kcal": 430,
+    "p": 42,
+    "c": 30,
+    "f": 15,
+    "ing": [
+      [
+        130,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        200,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "tortilla de milho",
+        "Mercearia"
+      ],
+      [
+        40,
+        "g",
+        "abacate",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "queijo muçarela",
+        "Laticínios e frios"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "un",
+        "pimenta jalapeño",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "coentro",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Cozinhe o frango, desfie e reserve o caldo.",
+      "Bata tomate, cebola e pimenta, refogue e junte ao caldo para o creme.",
+      "Adicione o frango desfiado e deixe ferver por 5 minutos.",
+      "Sirva com tiras de tortilla tostada, abacate, queijo, coentro e limão."
+    ]
+  },
+  {
+    "id": "x83",
+    "meal": "janta",
+    "name": "Fajitas de frango",
+    "tag": "🔥 Gostosa",
+    "emoji": "🫓",
+    "hue": 48,
+    "kcal": 440,
+    "p": 46,
+    "c": 30,
+    "f": 13,
+    "ing": [
+      [
+        150,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        1,
+        "un",
+        "tortilla de trigo",
+        "Mercearia"
+      ],
+      [
+        100,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "ml",
+        "óleo",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Corte o frango em tiras e tempere com páprica, cominho, sal e limão.",
+      "Grelhe em fogo alto no óleo até dourar e reserve.",
+      "Na mesma frigideira salteie pimentão e cebola em tiras al dente.",
+      "Junte tudo e sirva na tortilla quente."
+    ]
+  },
+  {
+    "id": "x84",
+    "meal": "janta",
+    "name": "Tacos de alface com carne moída",
+    "tag": "📱 TikTok",
+    "emoji": "🥬",
+    "hue": 110,
+    "kcal": 380,
+    "p": 40,
+    "c": 14,
+    "f": 17,
+    "ing": [
+      [
+        150,
+        "g",
+        "patinho moído",
+        "Carnes e ovos"
+      ],
+      [
+        80,
+        "g",
+        "alface",
+        "Hortifruti"
+      ],
+      [
+        80,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "queijo muçarela",
+        "Laticínios e frios"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "un",
+        "pimenta jalapeño",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Doure a carne moída com cebola, cominho e sal.",
+      "Separe folhas grandes de alface para servir de casquinha.",
+      "Preencha cada folha com a carne e monte como taco.",
+      "Cubra com tomate, queijo ralado, pimenta e limão."
+    ]
+  },
+  {
+    "id": "x85",
+    "meal": "janta",
+    "name": "Carne desfiada mexicana",
+    "tag": "🍱 Meal prep",
+    "emoji": "🥩",
+    "hue": 12,
+    "kcal": 420,
+    "p": 44,
+    "c": 28,
+    "f": 14,
+    "ing": [
+      [
+        160,
+        "g",
+        "acém",
+        "Carnes e ovos"
+      ],
+      [
+        80,
+        "g",
+        "feijão preto",
+        "Mercearia"
+      ],
+      [
+        150,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "cominho",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Cozinhe o acém na pressão até ficar macio e desfie.",
+      "Refogue cebola, alho e pimentão com páprica e cominho.",
+      "Junte a carne desfiada e o tomate picado e apure o molho.",
+      "Sirva com o feijão preto aquecido ao lado."
+    ]
+  },
+  {
+    "id": "x86",
+    "meal": "janta",
+    "name": "Camarão à mexicana",
+    "tag": "🔥 Gostosa",
+    "emoji": "🦐",
+    "hue": 5,
+    "kcal": 430,
+    "p": 40,
+    "c": 32,
+    "f": 12,
+    "ing": [
+      [
+        180,
+        "g",
+        "camarão",
+        "Carnes e ovos"
+      ],
+      [
+        100,
+        "g",
+        "arroz",
+        "Mercearia"
+      ],
+      [
+        150,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        50,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "dente",
+        "alho",
+        "Hortifruti"
+      ],
+      [
+        1,
+        "un",
+        "limão",
+        "Hortifruti"
+      ],
+      [
+        10,
+        "ml",
+        "óleo",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "coentro",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Tempere o camarão com alho, sal e limão.",
+      "Refogue cebola e pimentão no óleo, junte o tomate e cozinhe até formar molho.",
+      "Adicione o camarão e cozinhe por 4 minutos até ficar rosado.",
+      "Finalize com coentro e sirva sobre o arroz."
+    ]
+  },
+  {
+    "id": "x87",
+    "meal": "lanche",
+    "name": "Quesadilla fit de frango",
+    "tag": "📱 TikTok",
+    "emoji": "🧀",
+    "hue": 40,
+    "kcal": 315,
+    "p": 30,
+    "c": 26,
+    "f": 11,
+    "ing": [
+      [
+        1,
+        "un",
+        "tortilla de trigo",
+        "Mercearia"
+      ],
+      [
+        60,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        25,
+        "g",
+        "queijo muçarela",
+        "Laticínios e frios"
+      ],
+      [
+        30,
+        "g",
+        "pimentão",
+        "Hortifruti"
+      ],
+      [
+        20,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Grelhe e desfie o frango temperado com páprica.",
+      "Recheie metade da tortilla com frango, queijo, pimentão e cebola.",
+      "Dobre e doure na frigideira antiaderente dos dois lados até o queijo derreter.",
+      "Corte em triângulos e sirva."
+    ]
+  },
+  {
+    "id": "x88",
+    "meal": "lanche",
+    "name": "Tostada de feijão com queijo",
+    "tag": "🌱 Veg",
+    "emoji": "🫓",
+    "hue": 78,
+    "kcal": 250,
+    "p": 15,
+    "c": 34,
+    "f": 6,
+    "ing": [
+      [
+        1,
+        "un",
+        "tortilla de milho",
+        "Mercearia"
+      ],
+      [
+        80,
+        "g",
+        "feijão preto",
+        "Mercearia"
+      ],
+      [
+        60,
+        "g",
+        "queijo cottage",
+        "Laticínios e frios"
+      ],
+      [
+        60,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "coentro",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "un",
+        "pimenta jalapeño",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Toste a tortilla no forno ou frigideira até ficar crocante.",
+      "Amasse o feijão preto temperado e espalhe sobre a tortilla.",
+      "Cubra com o queijo cottage e o tomate picado.",
+      "Finalize com coentro e pimenta a gosto."
+    ]
+  },
+  {
+    "id": "x89",
+    "meal": "lanche",
+    "name": "Ovo recheado com atum",
+    "tag": "🔥 Gostosa",
+    "emoji": "🥚",
+    "hue": 45,
+    "kcal": 230,
+    "p": 24,
+    "c": 3,
+    "f": 14,
+    "ing": [
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "atum",
+        "Mercearia"
+      ],
+      [
+        20,
+        "g",
+        "requeijão light",
+        "Laticínios e frios"
+      ],
+      [
+        null,
+        "g",
+        "mostarda",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "cebolinha",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Cozinhe os ovos por 9 min e corte ao meio, retirando as gemas.",
+      "Amasse as gemas com o atum, o requeijão e a mostarda.",
+      "Tempere com sal e cebolinha e recheie as claras.",
+      "Sirva gelado."
+    ]
+  },
+  {
+    "id": "x90",
+    "meal": "lanche",
+    "name": "Edamame temperado",
+    "tag": "🌱 Veg",
+    "emoji": "🫛",
+    "hue": 110,
+    "kcal": 210,
+    "p": 18,
+    "c": 14,
+    "f": 9,
+    "ing": [
+      [
+        150,
+        "g",
+        "edamame",
+        "Hortifruti"
+      ],
+      [
+        5,
+        "g",
+        "gergelim",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "sal",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "pimenta",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Cozinhe o edamame em água fervente por 5 min e escorra.",
+      "Tempere com sal, pimenta e gergelim.",
+      "Sirva morno ou gelado, chupando os grãos das vagens."
+    ]
+  },
+  {
+    "id": "x91",
+    "meal": "lanche",
+    "name": "Mini quiche fit de frigideira",
+    "tag": "🔥 Gostosa",
+    "emoji": "🍳",
+    "hue": 30,
+    "kcal": 270,
+    "p": 24,
+    "c": 3,
+    "f": 17,
+    "ing": [
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        30,
+        "g",
+        "peito de peru",
+        "Laticínios e frios"
+      ],
+      [
+        30,
+        "g",
+        "queijo minas",
+        "Laticínios e frios"
+      ],
+      [
+        30,
+        "g",
+        "espinafre",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ]
+    ],
+    "steps": [
+      "Bata os ovos com o leite e uma pitada de sal.",
+      "Junte o peito de peru picado, o queijo e o espinafre.",
+      "Despeje em forminhas ou frigideira antiaderente tampada.",
+      "Cozinhe em fogo baixo por 8 min até firmar."
+    ]
+  },
+  {
+    "id": "x92",
+    "meal": "lanche",
+    "name": "Bolinho de atum assado",
+    "tag": "📱 TikTok",
+    "emoji": "🐟",
+    "hue": 200,
+    "kcal": 300,
+    "p": 35,
+    "c": 14,
+    "f": 10,
+    "ing": [
+      [
+        120,
+        "g",
+        "atum",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        20,
+        "g",
+        "aveia",
+        "Mercearia"
+      ],
+      [
+        30,
+        "g",
+        "cebola",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "salsa",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Misture o atum escorrido, o ovo, a aveia e a cebola picada.",
+      "Tempere com salsa e sal e modele bolinhos.",
+      "Disponha em forma forrada e leve ao forno a 200°C.",
+      "Asse por 20 min, virando na metade do tempo."
+    ]
+  },
+  {
+    "id": "x93",
+    "meal": "lanche",
+    "name": "Chips de grão-de-bico com dip",
+    "tag": "🌱 Veg",
+    "emoji": "🧆",
+    "hue": 38,
+    "kcal": 260,
+    "p": 24,
+    "c": 34,
+    "f": 6,
+    "ing": [
+      [
+        100,
+        "g",
+        "grão-de-bico",
+        "Mercearia"
+      ],
+      [
+        150,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ],
+      [
+        5,
+        "g",
+        "azeite",
+        "Temperos e molhos"
+      ],
+      [
+        null,
+        "g",
+        "páprica",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Seque o grão-de-bico cozido e misture com azeite e páprica.",
+      "Asse a 200°C por 25 min até ficar crocante.",
+      "Tempere o iogurte com sal e ervas para o dip.",
+      "Sirva os chips com o dip gelado."
+    ]
+  },
+  {
+    "id": "x94",
+    "meal": "lanche",
+    "name": "Salada de frango em pote",
+    "emoji": "🥗",
+    "hue": 130,
+    "kcal": 250,
+    "p": 31,
+    "c": 10,
+    "f": 9,
+    "ing": [
+      [
+        90,
+        "g",
+        "peito de frango",
+        "Carnes e ovos"
+      ],
+      [
+        30,
+        "g",
+        "milho",
+        "Mercearia"
+      ],
+      [
+        40,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        40,
+        "g",
+        "alface",
+        "Hortifruti"
+      ],
+      [
+        30,
+        "g",
+        "iogurte grego natural",
+        "Laticínios e frios"
+      ]
+    ],
+    "steps": [
+      "Desfie o frango cozido e tempere com sal.",
+      "No pote, faça camadas de iogurte, frango, milho e tomate.",
+      "Finalize com a alface picada por cima.",
+      "Feche o pote e leve para consumir; misture na hora."
+    ]
+  },
+  {
+    "id": "x95",
+    "meal": "lanche",
+    "name": "Cottage com torrada integral",
+    "emoji": "🧀",
+    "hue": 50,
+    "kcal": 280,
+    "p": 25,
+    "c": 16,
+    "f": 12,
+    "ing": [
+      [
+        150,
+        "g",
+        "queijo cottage",
+        "Laticínios e frios"
+      ],
+      [
+        2,
+        "un",
+        "torrada integral",
+        "Mercearia"
+      ],
+      [
+        1,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        40,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Cozinhe o ovo e corte em rodelas.",
+      "Tempere o cottage com sal e pimenta.",
+      "Espalhe o cottage sobre as torradas.",
+      "Cubra com ovo e tomate fatiados."
+    ]
+  },
+  {
+    "id": "x96",
+    "meal": "lanche",
+    "name": "Shake pós-treino de aveia",
+    "emoji": "🥤",
+    "hue": 25,
+    "kcal": 306,
+    "p": 33,
+    "c": 25,
+    "f": 8,
+    "ing": [
+      [
+        30,
+        "g",
+        "whey protein",
+        "Suplementos"
+      ],
+      [
+        150,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        20,
+        "g",
+        "aveia",
+        "Mercearia"
+      ],
+      [
+        10,
+        "g",
+        "pasta de amendoim",
+        "Mercearia"
+      ]
+    ],
+    "steps": [
+      "Coloque o leite, a aveia e a pasta de amendoim no liquidificador.",
+      "Adicione o whey e bata por 30 s.",
+      "Ajuste a consistência com mais leite se precisar.",
+      "Sirva imediatamente após o treino."
+    ]
+  },
+  {
+    "id": "x97",
+    "meal": "lanche",
+    "name": "Barra de proteína caseira",
+    "tag": "📱 TikTok",
+    "emoji": "🍫",
+    "hue": 18,
+    "kcal": 250,
+    "p": 21,
+    "c": 18,
+    "f": 10,
+    "ing": [
+      [
+        20,
+        "g",
+        "whey protein",
+        "Suplementos"
+      ],
+      [
+        20,
+        "g",
+        "aveia",
+        "Mercearia"
+      ],
+      [
+        15,
+        "g",
+        "pasta de amendoim",
+        "Mercearia"
+      ],
+      [
+        15,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ]
+    ],
+    "steps": [
+      "Misture o whey, a aveia e a pasta de amendoim.",
+      "Adicione o leite aos poucos até formar uma massa.",
+      "Modele em formato de barra e prense bem.",
+      "Leve à geladeira por 1 h antes de consumir."
+    ]
+  },
+  {
+    "id": "x98",
+    "meal": "lanche",
+    "name": "Pipoca proteica",
+    "tag": "🌱 Veg",
+    "emoji": "🍿",
+    "hue": 60,
+    "kcal": 290,
+    "p": 19,
+    "c": 23,
+    "f": 13,
+    "ing": [
+      [
+        25,
+        "g",
+        "milho de pipoca",
+        "Mercearia"
+      ],
+      [
+        25,
+        "g",
+        "queijo parmesão",
+        "Laticínios e frios"
+      ],
+      [
+        12,
+        "g",
+        "levedura nutricional",
+        "Mercearia"
+      ],
+      [
+        5,
+        "g",
+        "azeite",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Estoure o milho de pipoca com o azeite na panela.",
+      "Ainda quente, polvilhe o parmesão ralado.",
+      "Adicione a levedura nutricional e uma pitada de sal.",
+      "Misture bem e sirva na hora."
+    ]
+  },
+  {
+    "id": "x99",
+    "meal": "lanche",
+    "name": "Guacamole com ovo",
+    "tag": "🔥 Gostosa",
+    "emoji": "🥑",
+    "hue": 95,
+    "kcal": 275,
+    "p": 20,
+    "c": 10,
+    "f": 19,
+    "ing": [
+      [
+        70,
+        "g",
+        "abacate",
+        "Hortifruti"
+      ],
+      [
+        2,
+        "un",
+        "ovo",
+        "Carnes e ovos"
+      ],
+      [
+        50,
+        "g",
+        "queijo cottage",
+        "Laticínios e frios"
+      ],
+      [
+        40,
+        "g",
+        "tomate",
+        "Hortifruti"
+      ],
+      [
+        null,
+        "g",
+        "limão",
+        "Hortifruti"
+      ]
+    ],
+    "steps": [
+      "Amasse o abacate com suco de limão e sal.",
+      "Junte o tomate picado e o cottage.",
+      "Cozinhe os ovos, pique e misture ao guacamole.",
+      "Sirva gelado com palitos de legumes."
+    ]
+  },
+  {
+    "id": "x100",
+    "meal": "lanche",
+    "name": "Shake proteico de café",
+    "emoji": "☕",
+    "hue": 22,
+    "kcal": 190,
+    "p": 31,
+    "c": 13,
+    "f": 2,
+    "ing": [
+      [
+        30,
+        "g",
+        "whey protein",
+        "Suplementos"
+      ],
+      [
+        200,
+        "ml",
+        "leite desnatado",
+        "Laticínios e frios"
+      ],
+      [
+        100,
+        "ml",
+        "café",
+        "Mercearia"
+      ],
+      [
+        null,
+        "g",
+        "canela",
+        "Temperos e molhos"
+      ]
+    ],
+    "steps": [
+      "Prepare o café e deixe esfriar.",
+      "Bata o leite, o café e o whey no shaker ou liquidificador.",
+      "Polvilhe canela por cima.",
+      "Sirva bem gelado."
+    ]
   }
 ];
 

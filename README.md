@@ -15,7 +15,7 @@ automática**.
 - **🛒 Lista de compras** — soma os ingredientes de tudo que foi planejado (já
   ajustado pelas porções), agrupado por seção do mercado. Marque itens e copie a
   lista com um clique.
-- **📖 Receitas** — catálogo com **112 receitas**, filtrável por refeição e por
+- **📖 Receitas** — catálogo com **212 receitas**, filtrável por refeição e por
   tipo (🍗 frango, 🥩 carne, 🐟 peixe, 🥚 ovo, 🌱 vegetariano, 📱 TikTok,
   🍱 meal prep). Cada uma com medidas exatas, preparo em passos e multiplicador.
 
