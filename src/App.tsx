@@ -290,12 +290,12 @@ function RecipeRow({
     >
       <Thumb recipe={recipe} size="md" />
       <div className="min-w-0 flex-1">
-        <div className="flex items-center gap-1.5">
-          <h3 className="truncate text-sm font-semibold leading-tight tracking-tight">
+        <div className="flex items-start gap-1.5">
+          <h3 className="text-sm font-semibold leading-snug tracking-tight">
             {recipe.name}
           </h3>
           {recipe.tag && (
-            <span className="hidden shrink-0 rounded-full border border-amber/40 bg-amber/10 px-1.5 py-px font-mono text-[9px] font-semibold uppercase text-amber sm:inline">
+            <span className="mt-px shrink-0 rounded-full border border-amber/40 bg-amber/10 px-1.5 py-px font-mono text-[9px] font-semibold uppercase text-amber">
               {recipe.tag}
             </span>
           )}
@@ -968,7 +968,7 @@ export default function App() {
 
       {/* Picker dialog */}
       <Dialog open={picker !== null} onOpenChange={(o) => !o && setPicker(null)}>
-        <DialogContent>
+        <DialogContent className="sm:max-w-2xl">
           <DialogHeader>
             <DialogTitle>{picker ? MEAL_NAME[picker] : ""}</DialogTitle>
             <DialogDescription>
